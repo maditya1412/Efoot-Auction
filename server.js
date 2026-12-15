@@ -2,7 +2,7 @@ const path = require("path");
 const http = require("http");
 const express = require("express");
 const { Server } = require("socket.io");
-const rosterData = require("./players-prime.json");
+const rosterData = require("./public/players-prime.json");
 
 const app = express();
 const server = http.createServer(app);
