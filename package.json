@@ -3,8 +3,11 @@
   "version": "1.0.0",
   "private": true,
   "description": "Real-time Prime football auction for 2–8 managers",
-  "engines": { "node": ">=24" },
+  "engines": {
+    "node": ">=24"
+  },
   "scripts": {
+    "build": "node -e \"console.log('Static site ready')\"",
     "start": "node server.js"
   },
   "dependencies": {
