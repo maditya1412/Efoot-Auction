@@ -21,3 +21,4 @@ button{touch-action:manipulation}
   .player-line h2{font-size:30px}
   .bid-now strong{font-size:30px}
 }
+[hidden] { display: none !important; }
