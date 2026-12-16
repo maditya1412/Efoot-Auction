@@ -1,0 +1,11 @@
+[build]
+  publish = "public"
+
+[build.environment]
+  NODE_VERSION = "24"
+
+[server]
+  includedFiles = ["node_modules/**"]
+
+[server.scale]
+  max = 1
