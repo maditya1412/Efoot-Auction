@@ -1,0 +1,336 @@
+const path = require("path");
+const http = require("http");
+const express = require("express");
+const { Server } = require("socket.io");
+const rosterData = require("./public/players-prime.json");
+
+const app = express();
+const server = http.createServer(app);
+const io = new Server(server);
+const PORT = process.env.PORT || 3000;
+const rooms = new Map();
+const TIMER_SECONDS = 10;
+const FORMATIONS = {
+  "3-5-2": { def: 3, mid: 5, att: 2 },
+  "3-4-2-1": { def: 3, mid: 6, att: 1 },
+  "3-4-3": { def: 3, mid: 4, att: 3 },
+  "4-3-3": { def: 4, mid: 3, att: 3 },
+  "4-3-2-1": { def: 4, mid: 5, att: 1 },
+  "4-2-3-1": { def: 4, mid: 5, att: 1 },
+  "4-1-2-1-2": { def: 4, mid: 4, att: 2 },
+  "4-4-2": { def: 4, mid: 4, att: 2 },
+  "4-5-1": { def: 4, mid: 5, att: 1 },
+  "5-4-1": { def: 5, mid: 4, att: 1 },
+  "5-3-2": { def: 5, mid: 3, att: 2 }
+};
+const TACTICS = ["Tiki Taka", "Counter Attack", "Long Ball", "Out Wide"];
+const FORMATION_LAYOUTS = {
+  "3-5-2": [["CF", "CF"], ["AMF", "CMF", "CMF", "CMF", "AMF"], ["CB", "CB", "CB"], ["GK"]],
+  "3-4-2-1": [["CF"], ["AMF", "AMF"], ["CMF", "CMF", "CMF", "DMF"], ["CB", "CB", "CB"], ["GK"]],
+  "3-4-3": [["LW", "CF", "RW"], ["CMF", "CMF", "CMF", "DMF"], ["CB", "CB", "CB"], ["GK"]],
+  "4-3-3": [["LW", "CF", "RW"], ["CMF", "CMF", "DMF"], ["LB", "CB", "CB", "RB"], ["GK"]],
+  "4-3-2-1": [["CF"], ["AMF", "AMF"], ["CMF", "CMF", "DMF"], ["LB", "CB", "CB", "RB"], ["GK"]],
+  "4-2-3-1": [["CF"], ["AMF", "AMF", "AMF"], ["DMF", "DMF"], ["LB", "CB", "CB", "RB"], ["GK"]],
+  "4-1-2-1-2": [["CF", "CF"], ["AMF"], ["CMF", "CMF"], ["DMF"], ["LB", "CB", "CB", "RB"], ["GK"]],
+  "4-4-2": [["CF", "CF"], ["CMF", "AMF", "AMF", "CMF"], ["LB", "CB", "CB", "RB"], ["GK"]],
+  "4-5-1": [["CF"], ["AMF", "AMF"], ["CMF", "CMF", "DMF"], ["LB", "CB", "CB", "RB"], ["GK"]],
+  "5-4-1": [["CF"], ["AMF", "CMF", "CMF", "DMF"], ["LB", "CB", "CB", "CB", "RB"], ["GK"]],
+  "5-3-2": [["CF", "CF"], ["CMF", "CMF", "DMF"], ["LB", "CB", "CB", "CB", "RB"], ["GK"]]
+};
+
+function flattenRoster(data) {
+  const groups = [
+    [data.goalkeepers, "GK"],
+    [data.defenders?.centreBacks, "DEF"], [data.defenders?.wingbacks, "DEF"],
+    [data.midfielders?.cmf, "MID"], [data.midfielders?.amf, "MID"], [data.midfielders?.dmf, "MID"],
+    [data.attackers?.strikers, "ATT"], [data.attackers?.wingers, "ATT"], [data.attackers?.wideMidfielders, "ATT"]
+  ];
+  let n = 0;
+  return groups.flatMap(([items, phase]) => (items || []).map(p => ({
+    ...p, id: `p${n++}`, phase, startingBid: Number(p.rating) > 100 ? 2 : 1
+  })));
+}
+const roster = flattenRoster(rosterData);
+function shufflePlayers(players) {
+  const shuffled = [...players];
+  for (let i = shuffled.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [shuffled[i], shuffled[j]] = [shuffled[j], shuffled[i]];
+  }
+  return shuffled;
+}
+function buildAuctionQueue(players) {
+  const phases = ["GK", "DEF", "MID", "ATT"];
+  return phases.flatMap(phase => shufflePlayers(players.filter(player => player.phase === phase)));
+}
+function code() {
+  let value;
+  do { value = Math.random().toString(36).slice(2, 8).toUpperCase(); } while (rooms.has(value));
+  return value;
+}
+function blankSlots(formation) {
+  const f = FORMATIONS[formation];
+  return { gk: 1, def: f.def, mid: f.mid, att: f.att };
+}
+function groupKey(phase) { return ({ GK: "gk", DEF: "def", MID: "mid", ATT: "att" })[phase]; }
+function openSlots(m) { return m.slots; }
+function canTake(m, player) {
+  const k = groupKey(player.phase);
+  return m.squad.length < 11 && m.slots[k] > 0;
+}
+function publicRoom(room) {
+  return {
+    code: room.code, status: room.status, hostId: room.hostId,
+    managers: room.managers.map(m => ({
+      id: m.id, name: m.name, isHost: m.id === room.hostId, connected: m.connected,
+      budget: m.budget, formation: m.formation, formationReady: !!m.formation,
+      slots: m.slots, squad: m.squad, formationLayout: m.formation ? FORMATION_LAYOUTS[m.formation] : null, skips: m.skips, tactic: m.tactic, ready: m.ready
+    })),
+    auction: room.status === "auction" ? {
+      current: room.current, bid: room.bid, bidderId: room.bidderId,
+      secondsLeft: Math.max(0, Math.ceil((room.deadline - Date.now()) / 1000)),
+      number: room.queueIndex, total: room.queue.length, penalty: 1
+    } : null,
+    results: room.results || null
+  };
+}
+function emitRoom(room) { io.to(room.code).emit("state", publicRoom(room)); }
+function fail(socket, message) { socket.emit("notice", message); }
+function eligible(room, player) { return room.managers.filter(m => canTake(m, player)); }
+function clearTimer(room) { if (room.timer) clearTimeout(room.timer); room.timer = null; }
+function schedulePlayer(room) {
+  clearTimer(room);
+  if (room.status !== "auction") return;
+  if (room.managers.every(m => m.squad.length >= 11) || room.queueIndex >= room.queue.length) {
+    finishAuction(room);
+    return;
+  }
+  room.passed = new Set();
+  room.current = room.queue[room.queueIndex];
+  room.bid = room.current.startingBid - 1;
+  room.bidderId = null;
+  room.deadline = Date.now() + TIMER_SECONDS * 1000;
+  emitRoom(room);
+  room.timer = setTimeout(() => resolvePlayer(room), TIMER_SECONDS * 1000);
+}
+function debit(m, amount) { m.budget = Math.max(0, m.budget - amount); }
+function givePlayer(m, player, price, auto = false) {
+  if (!canTake(m, player)) return false;
+  if (!auto && m.budget < price) return false;
+  debit(m, price);
+  m.squad.push({ ...player, price, autoFilled: auto });
+  m.slots[groupKey(player.phase)]--;
+  return true;
+}
+function phaseSkipCount(m, phase) { return m.skips[phase] || 0; }
+function resolvePlayer(room) {
+  if (room.status !== "auction" || !room.current) return;
+  const player = room.current;
+  if (room.bidderId) {
+    const winner = room.managers.find(m => m.id === room.bidderId);
+    if (winner) givePlayer(winner, player, room.bid);
+  } else {
+    const options = eligible(room, player);
+    options.forEach(m => {
+      if (!room.passed.has(m.id)) m.skips[player.phase] = phaseSkipCount(m, player.phase) + 1;
+    });
+    const exhausted = options.length > 0 && options.every(m => phaseSkipCount(m, player.phase) > 2);
+    let assigned = false;
+    if (exhausted) {
+      const affordable = options.filter(m => m.budget >= player.startingBid);
+      if (affordable.length) {
+        const target = affordable[Math.floor(Math.random() * affordable.length)];
+        assigned = givePlayer(target, player, player.startingBid);
+        if (assigned) io.to(room.code).emit("notice", player.name + " was randomly assigned to " + target.name + " for " + player.startingBid + " credit(s).");
+      }
+    }
+    if (!assigned) room.skippedPlayers.push(player);
+  }
+  room.queueIndex++;
+  schedulePlayer(room);
+}
+function finishAuction(room) {
+  clearTimer(room);
+  const alreadyOwned = new Set(room.managers.flatMap(m => m.squad.map(p => p.id)));
+  const available = [...room.skippedPlayers, ...room.queue.slice(room.queueIndex)].filter(p => !alreadyOwned.has(p.id)).sort((a, b) => a.rating - b.rating);
+  for (const m of room.managers) {
+    while (m.squad.length < 11) {
+      const player = available.find(p => canTake(m, p));
+      if (!player) break;
+      available.splice(available.indexOf(player), 1);
+      givePlayer(m, player, 0, true);
+    }
+  }
+  room.status = "tactics";
+  room.current = null;
+  emitRoom(room);
+  io.to(room.code).emit("notice", "Auction complete. Choose a tactic and mark ready.");
+}
+function simulateMatch(a, b) {
+  const strength = m => (m.squad.reduce((s, p) => s + p.rating, 0) / Math.max(1, m.squad.length)) + (m.tactic === "Tiki Taka" ? 1 : 0);
+  const ga = Math.max(0, Math.round(Math.random() * 3 + (strength(a) - strength(b)) / 18));
+  const gb = Math.max(0, Math.round(Math.random() * 3 + (strength(b) - strength(a)) / 18));
+  const events = [];
+  const addEvents = (m, count, type) => {
+    for (let i = 0; i < count; i++) {
+      const p = m.squad[Math.floor(Math.random() * m.squad.length)];
+      if (p) events.push({ type, manager: m.name, player: p.name, minute: 1 + Math.floor(Math.random() * 90) });
+    }
+  };
+  addEvents(a, ga, "goal"); addEvents(b, gb, "goal");
+  addEvents(a, Math.floor(Math.random() * 3), "assist"); addEvents(b, Math.floor(Math.random() * 3), "assist");
+  if (Math.random() < .65) addEvents(Math.random() < .5 ? a : b, 1 + Math.floor(Math.random() * 2), "yellow");
+  if (Math.random() < .08) addEvents(Math.random() < .5 ? a : b, 1, "red");
+  return { home: a.name, away: b.name, homeGoals: ga, awayGoals: gb, events };
+}
+function runTournament(room) {
+  const teams = room.managers;
+  const table = new Map(teams.map(m => [m.id, { id: m.id, name: m.name, played: 0, won: 0, drawn: 0, lost: 0, gf: 0, ga: 0, points: 0 }]));
+  const league = [];
+  for (let i = 0; i < teams.length; i++) for (let j = i + 1; j < teams.length; j++) {
+    for (const [home, away] of [[teams[i], teams[j]], [teams[j], teams[i]]]) {
+      const match = simulateMatch(home, away); league.push(match);
+      const h = table.get(home.id), a = table.get(away.id);
+      h.played++; a.played++; h.gf += match.homeGoals; h.ga += match.awayGoals; a.gf += match.awayGoals; a.ga += match.homeGoals;
+      if (match.homeGoals > match.awayGoals) { h.won++; h.points += 3; a.lost++; }
+      else if (match.homeGoals < match.awayGoals) { a.won++; a.points += 3; h.lost++; }
+      else { h.drawn++; a.drawn++; h.points++; a.points++; }
+    }
+  }
+  const standings = [...table.values()].sort((a, b) => b.points - a.points || (b.gf-b.ga) - (a.gf-a.ga) || b.gf-a.gf);
+  const qualifiers = standings.slice(0, Math.min(4, standings.length)).map(row => teams.find(m => m.id === row.id));
+  const knockouts = [];
+  let champion = null, runnerUp = null;
+  if (qualifiers.length >= 4) {
+    const semi1 = simulateMatch(qualifiers[0], qualifiers[3]), semi2 = simulateMatch(qualifiers[1], qualifiers[2]);
+    knockouts.push({ ...semi1, stage: "Semifinal" }, { ...semi2, stage: "Semifinal" });
+    const winner = (match, x, y) => match.homeGoals === match.awayGoals ? (Math.random() < .5 ? x : y) : match.homeGoals > match.awayGoals ? x : y;
+    const w1 = winner(semi1, qualifiers[0], qualifiers[3]), w2 = winner(semi2, qualifiers[1], qualifiers[2]);
+    const l1 = w1 === qualifiers[0] ? qualifiers[3] : qualifiers[0], l2 = w2 === qualifiers[1] ? qualifiers[2] : qualifiers[1];
+    const final = simulateMatch(w1, w2), third = simulateMatch(l1, l2);
+    knockouts.push({ ...final, stage: "Final" }, { ...third, stage: "Third place" });
+    champion = winner(final, w1, w2).name; runnerUp = champion === w1.name ? w2.name : w1.name;
+  } else if (qualifiers.length === 3) {
+    const final = simulateMatch(qualifiers[0], qualifiers[1]);
+    knockouts.push({ ...final, stage: "Final" }, { ...simulateMatch(qualifiers[1], qualifiers[2]), stage: "Third place" });
+    champion = final.homeGoals >= final.awayGoals ? qualifiers[0].name : qualifiers[1].name;
+    runnerUp = champion === qualifiers[0].name ? qualifiers[1].name : qualifiers[0].name;
+  } else if (qualifiers.length === 2) {
+    const final = simulateMatch(qualifiers[0], qualifiers[1]); knockouts.push({ ...final, stage: "Final" });
+    champion = final.homeGoals >= final.awayGoals ? qualifiers[0].name : qualifiers[1].name;
+    runnerUp = champion === qualifiers[0].name ? qualifiers[1].name : qualifiers[0].name;
+  } else champion = qualifiers[0]?.name || null;
+  const events = [...league, ...knockouts].flatMap(m => m.events);
+  room.status = "finished";
+  room.results = { standings, league, knockouts, champion, runnerUp,
+    totals: { goals: events.filter(e => e.type === "goal").length, assists: events.filter(e => e.type === "assist").length, yellowCards: events.filter(e => e.type === "yellow").length, redCards: events.filter(e => e.type === "red").length },
+    events: events.slice(0, 60), simulated: true };
+  emitRoom(room);
+}
+function cleanName(value) { return String(value || "").trim().replace(/[<>]/g, "").slice(0, 20); }
+
+app.get("/", (_req, res) => res.sendFile(path.join(__dirname, "index.html")));
+app.use("/css", express.static(path.join(__dirname, "css"), { index: false }));
+app.get("/js/client.js", (_req, res) => res.sendFile(path.join(__dirname, "js", "client.js")));
+app.get("/players-prime.json", (_req, res) => res.sendFile(path.join(__dirname, "players-prime.json")));
+app.get("/health", (_req, res) => res.json({ ok: true, rooms: rooms.size, players: roster.length }));
+io.on("connection", socket => {
+  socket.on("create", ({ name }, ack = () => {}) => {
+    name = cleanName(name);
+    if (!name) return ack({ error: "Enter your manager name." });
+    const room = { code: code(), hostId: socket.id, status: "lobby", managers: [], queue: [], skippedPlayers: [], passed: new Set(), queueIndex: 0, current: null, bid: 0, bidderId: null, deadline: 0, timer: null };
+    room.managers.push({ id: socket.id, socketId: socket.id, name, budget: 100, formation: null, slots: null, squad: [], skips: {}, tactic: null, ready: false, connected: true });
+    rooms.set(room.code, room); socket.join(room.code); socket.data.room = room.code; socket.data.manager = socket.id;
+    ack({ ok: true, code: room.code, managerId: socket.id }); emitRoom(room);
+  });
+  socket.on("join", ({ code: roomCode, name }, ack = () => {}) => {
+    const room = rooms.get(String(roomCode || "").toUpperCase()); name = cleanName(name);
+    if (!room) return ack({ error: "That room code was not found." });
+    if (room.status !== "lobby") return ack({ error: "This auction has already started." });
+    if (room.managers.length >= 8) return ack({ error: "This room is full." });
+    if (!name) return ack({ error: "Enter your manager name." });
+    const manager = { id: socket.id, socketId: socket.id, name, budget: 100, formation: null, slots: null, squad: [], skips: {}, tactic: null, ready: false, connected: true };
+    room.managers.push(manager); socket.join(room.code); socket.data.room = room.code; socket.data.manager = manager.id;
+    ack({ ok: true, code: room.code, managerId: manager.id }); emitRoom(room);
+  });
+  socket.on("reconnect-room", ({ code: roomCode, managerId }, ack = () => {}) => {
+    const room = rooms.get(String(roomCode || "").toUpperCase());
+    const m = room?.managers.find(x => x.id === managerId);
+    if (!m) return ack({ error: "Your room session could not be restored." });
+    if (m.connected) m.socketId && io.sockets.sockets.get(m.socketId)?.disconnect(true);
+    m.socketId = socket.id; m.connected = true;
+    if (room.hostId === managerId) room.hostId = managerId;
+    socket.join(room.code); socket.data.room = room.code; socket.data.manager = managerId;
+    ack({ ok: true, code: room.code, managerId }); emitRoom(room);
+  });
+  socket.on("formation", ({ formation }) => {
+    const room = rooms.get(socket.data.room), m = room?.managers.find(x => x.id === socket.data.manager);
+    if (!room || room.status !== "formation" || !FORMATIONS[formation] || !m) return;
+    m.formation = formation; m.slots = blankSlots(formation); emitRoom(room);
+  });
+  socket.on("start-formations", () => {
+    const room = rooms.get(socket.data.room);
+    if (!room || room.hostId !== socket.data.manager || room.status !== "lobby") return;
+    if (room.managers.length < 2) return fail(socket, "At least two managers are needed.");
+    room.status = "formation"; emitRoom(room);
+  });
+  socket.on("start-auction", () => {
+    const room = rooms.get(socket.data.room);
+    if (!room || room.hostId !== socket.data.manager || room.status !== "formation") return;
+    if (room.managers.some(m => !m.formation)) return fail(socket, "Every manager must choose a formation first.");
+    room.status = "auction"; room.queue = buildAuctionQueue(roster); room.queueIndex = 0;
+    schedulePlayer(room);
+  });
+  socket.on("bid", ({ increment }) => {
+    const room = rooms.get(socket.data.room), m = room?.managers.find(x => x.id === socket.data.manager);
+    if (!room || room.status !== "auction" || !m || !room.current || Date.now() >= room.deadline || room.passed.has(m.id)) return;
+    if (!canTake(m, room.current)) return fail(socket, "Your formation has no open slot for this position.");
+    const amount = room.bid + Math.max(1, Math.min(10, Number(increment) || 1));
+    if (amount > m.budget) return fail(socket, "That bid is above your remaining credits.");
+    room.bid = amount; room.bidderId = m.id; room.deadline = Date.now() + TIMER_SECONDS * 1000;
+    clearTimer(room); room.timer = setTimeout(() => resolvePlayer(room), TIMER_SECONDS * 1000); emitRoom(room);
+  });
+  socket.on("pass", () => {
+    const room = rooms.get(socket.data.room), m = room?.managers.find(x => x.id === socket.data.manager);
+    if (!room || room.status !== "auction" || !m || !room.current || !canTake(m, room.current)) return;
+    if (room.passed.has(m.id)) return;
+    if (phaseSkipCount(m, room.current.phase) >= 2 && m.budget < 1) return fail(socket, "You have no credits for another pass.");
+    room.passed.add(m.id);
+    m.skips[room.current.phase] = phaseSkipCount(m, room.current.phase) + 1;
+    if (phaseSkipCount(m, room.current.phase) > 2) debit(m, 1);
+    emitRoom(room);
+    const options = eligible(room, room.current);
+    if (options.length && options.every(x => room.passed.has(x.id))) {
+      clearTimer(room);
+      resolvePlayer(room);
+    }
+  });
+  socket.on("tactic", ({ tactic }) => {
+    const room = rooms.get(socket.data.room), m = room?.managers.find(x => x.id === socket.data.manager);
+    if (!room || room.status !== "tactics" || !m || !TACTICS.includes(tactic)) return;
+    m.tactic = tactic; m.ready = false; emitRoom(room);
+  });
+  socket.on("ready", () => {
+    const room = rooms.get(socket.data.room), m = room?.managers.find(x => x.id === socket.data.manager);
+    if (!room || room.status !== "tactics" || !m?.tactic) return fail(socket, "Choose a tactic before readying.");
+    m.ready = true; emitRoom(room);
+
+  });
+  socket.on("start-simulation", () => {
+    const room = rooms.get(socket.data.room);
+    if (!room || room.status !== "tactics" || room.hostId !== socket.data.manager) return;
+    if (room.managers.some(m => !m.tactic || !m.ready)) return fail(socket, "Every manager must review their team and mark ready first.");
+    runTournament(room);
+  });`r`n  socket.on("disconnect", () => {
+    const room = rooms.get(socket.data.room), m = room?.managers.find(x => x.id === socket.data.manager);
+    if (m && m.socketId === socket.id) { m.connected = false; emitRoom(room); }
+  });
+});
+if (require.main === module) server.listen(PORT, () => console.log("Efoot Auction listening at http://localhost:" + PORT));
+module.exports = server;
+
+
+
+
+
+

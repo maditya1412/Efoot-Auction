@@ -1,0 +1,1355 @@
+{
+  "mode": "Prime",
+  "goalkeepers": [
+    {
+      "name": "Gianluigi Buffon",
+      "type": "Prime",
+      "position": "GK",
+      "rating": 103,
+      "playstyle": "Defensive Goalkeeper",
+      "startingBid": 2
+    },
+    {
+      "name": "Iker Casillas",
+      "type": "Prime",
+      "position": "GK",
+      "rating": 102,
+      "playstyle": "Offensive Goalkeeper",
+      "startingBid": 2
+    },
+    {
+      "name": "Manuel Neuer",
+      "type": "Prime",
+      "position": "GK",
+      "rating": 103,
+      "playstyle": "Offensive Goalkeeper",
+      "startingBid": 2
+    },
+    {
+      "name": "Thibaut Courtois",
+      "type": "Prime",
+      "position": "GK",
+      "rating": 101,
+      "playstyle": "Defensive Goalkeeper",
+      "startingBid": 2
+    },
+    {
+      "name": "Gianluigi Donnarumma",
+      "type": "Prime",
+      "position": "GK",
+      "rating": 99,
+      "playstyle": "Defensive Goalkeeper",
+      "startingBid": 1
+    },
+    {
+      "name": "Petr Čech",
+      "type": "Prime",
+      "position": "GK",
+      "rating": 102,
+      "playstyle": "Defensive Goalkeeper",
+      "startingBid": 2
+    },
+    {
+      "name": "Edwin van der Sar",
+      "type": "Prime",
+      "position": "GK",
+      "rating": 101,
+      "playstyle": "Offensive Goalkeeper",
+      "startingBid": 2
+    },
+    {
+      "name": "Peter Schmeichel",
+      "type": "Prime",
+      "position": "GK",
+      "rating": 101,
+      "playstyle": "Defensive Goalkeeper",
+      "startingBid": 2
+    },
+    {
+      "name": "Oliver Kahn",
+      "type": "Prime",
+      "position": "GK",
+      "rating": 101,
+      "playstyle": "Offensive Goalkeeper",
+      "startingBid": 2
+    },
+    {
+      "name": "Lev Yashin",
+      "type": "Prime",
+      "position": "GK",
+      "rating": 104,
+      "playstyle": "Defensive Goalkeeper",
+      "startingBid": 2
+    },
+    {
+      "name": "Gordon Banks",
+      "type": "Prime",
+      "position": "GK",
+      "rating": 99,
+      "playstyle": "Defensive Goalkeeper",
+      "startingBid": 1
+    },
+    {
+      "name": "Dino Zoff",
+      "type": "Prime",
+      "position": "GK",
+      "rating": 100,
+      "playstyle": "Defensive Goalkeeper",
+      "startingBid": 1
+    },
+    {
+      "name": "Alisson Becker",
+      "type": "Prime",
+      "position": "GK",
+      "rating": 99,
+      "playstyle": "Offensive Goalkeeper",
+      "startingBid": 1
+    },
+    {
+      "name": "Ederson",
+      "type": "Prime",
+      "position": "GK",
+      "rating": 98,
+      "playstyle": "Offensive Goalkeeper",
+      "startingBid": 1
+    },
+    {
+      "name": "Jan Oblak",
+      "type": "Prime",
+      "position": "GK",
+      "rating": 99,
+      "playstyle": "Defensive Goalkeeper",
+      "startingBid": 1
+    },
+    {
+      "name": "David Seaman",
+      "type": "Prime",
+      "position": "GK",
+      "rating": 97,
+      "playstyle": "Defensive Goalkeeper",
+      "startingBid": 1
+    }
+  ],
+  "defenders": {
+    "centreBacks": [
+      {
+        "name": "Paolo Maldini",
+        "type": "Prime",
+        "position": "CB",
+        "rating": 104,
+        "playstyle": "Build Up",
+        "startingBid": 2
+      },
+      {
+        "name": "Alessandro Nesta",
+        "type": "Prime",
+        "position": "CB",
+        "rating": 102,
+        "playstyle": "Build Up",
+        "startingBid": 2
+      },
+      {
+        "name": "Fabio Cannavaro",
+        "type": "Prime",
+        "position": "CB",
+        "rating": 102,
+        "playstyle": "Destroyer",
+        "startingBid": 2
+      },
+      {
+        "name": "Virgil van Dijk",
+        "type": "Prime",
+        "position": "CB",
+        "rating": 103,
+        "playstyle": "Build Up",
+        "startingBid": 2
+      },
+      {
+        "name": "Marquinhos",
+        "type": "Prime",
+        "position": "CB",
+        "rating": 99,
+        "playstyle": "Build Up",
+        "startingBid": 1
+      },
+      {
+        "name": "Lilian Thuram",
+        "type": "Prime",
+        "position": "CB",
+        "rating": 100,
+        "playstyle": "Destroyer",
+        "startingBid": 1
+      },
+      {
+        "name": "Marcel Desailly",
+        "type": "Prime",
+        "position": "CB",
+        "rating": 101,
+        "playstyle": "Destroyer",
+        "startingBid": 2
+      },
+      {
+        "name": "Franco Baresi",
+        "type": "Prime",
+        "position": "CB",
+        "rating": 102,
+        "playstyle": "Build Up",
+        "startingBid": 2
+      },
+      {
+        "name": "Franz Beckenbauer",
+        "type": "Prime",
+        "position": "CB",
+        "rating": 104,
+        "playstyle": "Build Up",
+        "startingBid": 2
+      },
+      {
+        "name": "Sergio Ramos",
+        "type": "Prime",
+        "position": "CB",
+        "rating": 101,
+        "playstyle": "Destroyer",
+        "startingBid": 2
+      },
+      {
+        "name": "Rio Ferdinand",
+        "type": "Prime",
+        "position": "CB",
+        "rating": 101,
+        "playstyle": "Build Up",
+        "startingBid": 2
+      },
+      {
+        "name": "Nemanja Vidić",
+        "type": "Prime",
+        "position": "CB",
+        "rating": 101,
+        "playstyle": "Destroyer",
+        "startingBid": 2
+      },
+      {
+        "name": "John Terry",
+        "type": "Prime",
+        "position": "CB",
+        "rating": 101,
+        "playstyle": "Build Up",
+        "startingBid": 2
+      },
+      {
+        "name": "Vincent Kompany",
+        "type": "Prime",
+        "position": "CB",
+        "rating": 100,
+        "playstyle": "Build Up",
+        "startingBid": 1
+      },
+      {
+        "name": "Giorgio Chiellini",
+        "type": "Prime",
+        "position": "CB",
+        "rating": 99,
+        "playstyle": "Destroyer",
+        "startingBid": 1
+      },
+      {
+        "name": "Leonardo Bonucci",
+        "type": "Prime",
+        "position": "CB",
+        "rating": 98,
+        "playstyle": "Build Up",
+        "startingBid": 1
+      },
+      {
+        "name": "Raphaël Varane",
+        "type": "Prime",
+        "position": "CB",
+        "rating": 100,
+        "playstyle": "Build Up",
+        "startingBid": 1
+      },
+      {
+        "name": "Thiago Silva",
+        "type": "Prime",
+        "position": "CB",
+        "rating": 100,
+        "playstyle": "Build Up",
+        "startingBid": 1
+      },
+      {
+        "name": "Jaap Stam",
+        "type": "Prime",
+        "position": "CB",
+        "rating": 100,
+        "playstyle": "Destroyer",
+        "startingBid": 1
+      },
+      {
+        "name": "Carles Puyol",
+        "type": "Prime",
+        "position": "CB",
+        "rating": 101,
+        "playstyle": "Destroyer",
+        "startingBid": 2
+      },
+      {
+        "name": "Fernando Hierro",
+        "type": "Prime",
+        "position": "CB",
+        "rating": 99,
+        "playstyle": "Build Up",
+        "startingBid": 1
+      },
+      {
+        "name": "Ronald Koeman",
+        "type": "Prime",
+        "position": "CB",
+        "rating": 100,
+        "playstyle": "Build Up",
+        "startingBid": 1
+      },
+      {
+        "name": "Laurent Blanc",
+        "type": "Prime",
+        "position": "CB",
+        "rating": 99,
+        "playstyle": "Build Up",
+        "startingBid": 1
+      },
+      {
+        "name": "Ricardo Carvalho",
+        "type": "Prime",
+        "position": "CB",
+        "rating": 98,
+        "playstyle": "Build Up",
+        "startingBid": 1
+      },
+      {
+        "name": "Lúcio",
+        "type": "Prime",
+        "position": "CB",
+        "rating": 99,
+        "playstyle": "Destroyer",
+        "startingBid": 1
+      },
+      {
+        "name": "Sol Campbell",
+        "type": "Prime",
+        "position": "CB",
+        "rating": 99,
+        "playstyle": "Build Up",
+        "startingBid": 1
+      },
+      {
+        "name": "Diego Godín",
+        "type": "Prime",
+        "position": "CB",
+        "rating": 98,
+        "playstyle": "Build Up",
+        "startingBid": 1
+      },
+      {
+        "name": "Bobby Moore",
+        "type": "Prime",
+        "position": "CB",
+        "rating": 101,
+        "playstyle": "Build Up",
+        "startingBid": 2
+      },
+      {
+        "name": "Rúben Dias",
+        "type": "Prime",
+        "position": "CB",
+        "rating": 99,
+        "playstyle": "Build Up",
+        "startingBid": 1
+      },
+      {
+        "name": "Gerard Piqué",
+        "type": "Prime",
+        "position": "CB",
+        "rating": 99,
+        "playstyle": "Build Up",
+        "startingBid": 1
+      }
+    ],
+    "wingbacks": [
+      {
+        "name": "Roberto Carlos",
+        "type": "Prime",
+        "position": "LB",
+        "rating": 103,
+        "playstyle": "Offensive Full-back",
+        "startingBid": 2
+      },
+      {
+        "name": "Cafu",
+        "type": "Prime",
+        "position": "RB",
+        "rating": 101,
+        "playstyle": "Offensive Full-back",
+        "startingBid": 2
+      },
+      {
+        "name": "Dani Alves",
+        "type": "Prime",
+        "position": "RB",
+        "rating": 101,
+        "playstyle": "Offensive Full-back",
+        "startingBid": 2
+      },
+      {
+        "name": "Philipp Lahm",
+        "type": "Prime",
+        "position": "LB",
+        "rating": 101,
+        "playstyle": "Defensive Full-back",
+        "startingBid": 2
+      },
+      {
+        "name": "Javier Zanetti",
+        "type": "Prime",
+        "position": "RB",
+        "rating": 100,
+        "playstyle": "Box-to-Box",
+        "startingBid": 1
+      },
+      {
+        "name": "Marcelo",
+        "type": "Prime",
+        "position": "LB",
+        "rating": 100,
+        "playstyle": "Offensive Full-back",
+        "startingBid": 1
+      },
+      {
+        "name": "Ashley Cole",
+        "type": "Prime",
+        "position": "LB",
+        "rating": 99,
+        "playstyle": "Defensive Full-back",
+        "startingBid": 1
+      },
+      {
+        "name": "Bixente Lizarazu",
+        "type": "Prime",
+        "position": "LB",
+        "rating": 97,
+        "playstyle": "Offensive Full-back",
+        "startingBid": 1
+      },
+      {
+        "name": "Jordi Alba",
+        "type": "Prime",
+        "position": "LB",
+        "rating": 98,
+        "playstyle": "Offensive Full-back",
+        "startingBid": 1
+      },
+      {
+        "name": "Theo Hernández",
+        "type": "Prime",
+        "position": "LB",
+        "rating": 99,
+        "playstyle": "Offensive Full-back",
+        "startingBid": 1
+      },
+      {
+        "name": "Achraf Hakimi",
+        "type": "Prime",
+        "position": "RB",
+        "rating": 100,
+        "playstyle": "Offensive Full-back",
+        "startingBid": 1
+      },
+      {
+        "name": "Trent Alexander-Arnold",
+        "type": "Prime",
+        "position": "RB",
+        "rating": 99,
+        "playstyle": "Cross Specialist",
+        "startingBid": 1
+      },
+      {
+        "name": "Maicon",
+        "type": "Prime",
+        "position": "RB",
+        "rating": 99,
+        "playstyle": "Offensive Full-back",
+        "startingBid": 1
+      },
+      {
+        "name": "Kyle Walker",
+        "type": "Prime",
+        "position": "RB",
+        "rating": 98,
+        "playstyle": "Defensive Full-back",
+        "startingBid": 1
+      },
+      {
+        "name": "Dani Carvajal",
+        "type": "Prime",
+        "position": "RB",
+        "rating": 97,
+        "playstyle": "Defensive Full-back",
+        "startingBid": 1
+      },
+      {
+        "name": "Alphonso Davies",
+        "type": "Prime",
+        "position": "LB",
+        "rating": 99,
+        "playstyle": "Offensive Full-back",
+        "startingBid": 1
+      },
+      {
+        "name": "Antonio Valencia",
+        "type": "Prime",
+        "position": "RB",
+        "rating": 96,
+        "playstyle": "Offensive Full-back",
+        "startingBid": 1
+      },
+      {
+        "name": "Leighton Baines",
+        "type": "Prime",
+        "position": "LB",
+        "rating": 96,
+        "playstyle": "Cross Specialist",
+        "startingBid": 1
+      },
+      {
+        "name": "Éric Abidal",
+        "type": "Prime",
+        "position": "LB",
+        "rating": 97,
+        "playstyle": "Defensive Full-back",
+        "startingBid": 1
+      },
+      {
+        "name": "Reece James",
+        "type": "Prime",
+        "position": "RB",
+        "rating": 97,
+        "playstyle": "Defensive Full-back",
+        "startingBid": 1
+      }
+    ]
+  },
+  "midfielders": {
+    "cmf": [
+      {
+        "name": "Luka Modrić",
+        "type": "Prime",
+        "position": "CMF",
+        "rating": 103,
+        "playstyle": "Orchestrator",
+        "startingBid": 2
+      },
+      {
+        "name": "Xavi",
+        "type": "Prime",
+        "position": "CMF",
+        "rating": 102,
+        "playstyle": "Orchestrator",
+        "startingBid": 2
+      },
+      {
+        "name": "Andrés Iniesta",
+        "type": "Prime",
+        "position": "CMF",
+        "rating": 102,
+        "playstyle": "Creative Playmaker",
+        "startingBid": 2
+      },
+      {
+        "name": "Kevin De Bruyne",
+        "type": "Prime",
+        "position": "CMF",
+        "rating": 103,
+        "playstyle": "Creative Playmaker",
+        "startingBid": 2
+      },
+      {
+        "name": "Federico Valverde",
+        "type": "Prime",
+        "position": "CMF",
+        "rating": 100,
+        "playstyle": "Box-to-Box",
+        "startingBid": 1
+      },
+      {
+        "name": "Paul Scholes",
+        "type": "Prime",
+        "position": "CMF",
+        "rating": 101,
+        "playstyle": "Orchestrator",
+        "startingBid": 2
+      },
+      {
+        "name": "Andrea Pirlo",
+        "type": "Prime",
+        "position": "CMF",
+        "rating": 102,
+        "playstyle": "Orchestrator",
+        "startingBid": 2
+      },
+      {
+        "name": "Steven Gerrard",
+        "type": "Prime",
+        "position": "CMF",
+        "rating": 101,
+        "playstyle": "Box-to-Box",
+        "startingBid": 2
+      },
+      {
+        "name": "Frank Lampard",
+        "type": "Prime",
+        "position": "CMF",
+        "rating": 101,
+        "playstyle": "Hole Player",
+        "startingBid": 2
+      },
+      {
+        "name": "Clarence Seedorf",
+        "type": "Prime",
+        "position": "CMF",
+        "rating": 100,
+        "playstyle": "Box-to-Box",
+        "startingBid": 1
+      },
+      {
+        "name": "Michael Ballack",
+        "type": "Prime",
+        "position": "CMF",
+        "rating": 101,
+        "playstyle": "Box-to-Box",
+        "startingBid": 2
+      },
+      {
+        "name": "Toni Kroos",
+        "type": "Prime",
+        "position": "CMF",
+        "rating": 101,
+        "playstyle": "Orchestrator",
+        "startingBid": 2
+      },
+      {
+        "name": "David Beckham",
+        "type": "Prime",
+        "position": "CMF",
+        "rating": 100,
+        "playstyle": "Orchestrator",
+        "startingBid": 1
+      },
+      {
+        "name": "Jude Bellingham",
+        "type": "Prime",
+        "position": "CMF",
+        "rating": 101,
+        "playstyle": "Box-to-Box",
+        "startingBid": 2
+      },
+      {
+        "name": "Pedri",
+        "type": "Prime",
+        "position": "CMF",
+        "rating": 99,
+        "playstyle": "Creative Playmaker",
+        "startingBid": 1
+      },
+      {
+        "name": "Cesc Fàbregas",
+        "type": "Prime",
+        "position": "CMF",
+        "rating": 99,
+        "playstyle": "Orchestrator",
+        "startingBid": 1
+      },
+      {
+        "name": "Yaya Touré",
+        "type": "Prime",
+        "position": "CMF",
+        "rating": 101,
+        "playstyle": "Box-to-Box",
+        "startingBid": 2
+      },
+      {
+        "name": "Bernardo Silva",
+        "type": "Prime",
+        "position": "CMF",
+        "rating": 100,
+        "playstyle": "Creative Playmaker",
+        "startingBid": 1
+      },
+      {
+        "name": "Michael Essien",
+        "type": "Prime",
+        "position": "CMF",
+        "rating": 99,
+        "playstyle": "Box-to-Box",
+        "startingBid": 1
+      },
+      {
+        "name": "Paul Pogba",
+        "type": "Prime",
+        "position": "CMF",
+        "rating": 99,
+        "playstyle": "Box-to-Box",
+        "startingBid": 1
+      }
+    ],
+    "amf": [
+      {
+        "name": "Diego Maradona",
+        "type": "Prime",
+        "position": "AMF",
+        "rating": 104,
+        "playstyle": "Classic No. 10",
+        "startingBid": 2
+      },
+      {
+        "name": "Zinédine Zidane",
+        "type": "Prime",
+        "position": "AMF",
+        "rating": 104,
+        "playstyle": "Classic No. 10",
+        "startingBid": 2
+      },
+      {
+        "name": "Kaká",
+        "type": "Prime",
+        "position": "AMF",
+        "rating": 102,
+        "playstyle": "Hole Player",
+        "startingBid": 2
+      },
+      {
+        "name": "Zico",
+        "type": "Prime",
+        "position": "AMF",
+        "rating": 102,
+        "playstyle": "Creative Playmaker",
+        "startingBid": 2
+      },
+      {
+        "name": "Michel Platini",
+        "type": "Prime",
+        "position": "AMF",
+        "rating": 102,
+        "playstyle": "Creative Playmaker",
+        "startingBid": 2
+      },
+      {
+        "name": "Dennis Bergkamp",
+        "type": "Prime",
+        "position": "AMF",
+        "rating": 101,
+        "playstyle": "Classic No. 10",
+        "startingBid": 2
+      },
+      {
+        "name": "Francesco Totti",
+        "type": "Prime",
+        "position": "AMF",
+        "rating": 101,
+        "playstyle": "Hole Player",
+        "startingBid": 2
+      },
+      {
+        "name": "Johan Cruyff",
+        "type": "Prime",
+        "position": "AMF",
+        "rating": 104,
+        "playstyle": "Hole Player",
+        "startingBid": 2
+      },
+      {
+        "name": "Bruno Fernandes",
+        "type": "Prime",
+        "position": "AMF",
+        "rating": 100,
+        "playstyle": "Creative Playmaker",
+        "startingBid": 1
+      },
+      {
+        "name": "Mesut Özil",
+        "type": "Prime",
+        "position": "AMF",
+        "rating": 99,
+        "playstyle": "Creative Playmaker",
+        "startingBid": 1
+      },
+      {
+        "name": "David Silva",
+        "type": "Prime",
+        "position": "AMF",
+        "rating": 100,
+        "playstyle": "Creative Playmaker",
+        "startingBid": 1
+      },
+      {
+        "name": "Juan Román Riquelme",
+        "type": "Prime",
+        "position": "AMF",
+        "rating": 100,
+        "playstyle": "Classic No. 10",
+        "startingBid": 1
+      },
+      {
+        "name": "Rui Costa",
+        "type": "Prime",
+        "position": "AMF",
+        "rating": 99,
+        "playstyle": "Creative Playmaker",
+        "startingBid": 1
+      },
+      {
+        "name": "Gheorghe Hagi",
+        "type": "Prime",
+        "position": "AMF",
+        "rating": 100,
+        "playstyle": "Creative Playmaker",
+        "startingBid": 1
+      },
+      {
+        "name": "Phil Foden",
+        "type": "Prime",
+        "position": "AMF",
+        "rating": 99,
+        "playstyle": "Hole Player",
+        "startingBid": 1
+      },
+      {
+        "name": "Martin Ødegaard",
+        "type": "Prime",
+        "position": "AMF",
+        "rating": 99,
+        "playstyle": "Creative Playmaker",
+        "startingBid": 1
+      },
+      {
+        "name": "Cole Palmer",
+        "type": "Prime",
+        "position": "AMF",
+        "rating": 98,
+        "playstyle": "Creative Playmaker",
+        "startingBid": 1
+      },
+      {
+        "name": "Ronaldinho",
+        "type": "Prime",
+        "position": "AMF",
+        "rating": 104,
+        "playstyle": "Creative Playmaker",
+        "startingBid": 2
+      },
+      {
+        "name": "Antoine Griezmann",
+        "type": "Prime",
+        "position": "AMF",
+        "rating": 100,
+        "playstyle": "Hole Player",
+        "startingBid": 1
+      },
+      {
+        "name": "Ruud Gullit",
+        "type": "Prime",
+        "position": "AMF",
+        "rating": 102,
+        "playstyle": "Hole Player",
+        "startingBid": 2
+      }
+    ],
+    "dmf": [
+      {
+        "name": "Patrick Vieira",
+        "type": "Prime",
+        "position": "DMF",
+        "rating": 103,
+        "playstyle": "Destroyer",
+        "startingBid": 2
+      },
+      {
+        "name": "Rodri",
+        "type": "Prime",
+        "position": "DMF",
+        "rating": 102,
+        "playstyle": "Anchor Man",
+        "startingBid": 2
+      },
+      {
+        "name": "N'Golo Kanté",
+        "type": "Prime",
+        "position": "DMF",
+        "rating": 101,
+        "playstyle": "Box-to-Box",
+        "startingBid": 2
+      },
+      {
+        "name": "Claude Makélélé",
+        "type": "Prime",
+        "position": "DMF",
+        "rating": 101,
+        "playstyle": "Anchor Man",
+        "startingBid": 2
+      },
+      {
+        "name": "Sergio Busquets",
+        "type": "Prime",
+        "position": "DMF",
+        "rating": 100,
+        "playstyle": "Anchor Man",
+        "startingBid": 1
+      },
+      {
+        "name": "Casemiro",
+        "type": "Prime",
+        "position": "DMF",
+        "rating": 99,
+        "playstyle": "Destroyer",
+        "startingBid": 1
+      },
+      {
+        "name": "Frank Rijkaard",
+        "type": "Prime",
+        "position": "DMF",
+        "rating": 102,
+        "playstyle": "Anchor Man",
+        "startingBid": 2
+      },
+      {
+        "name": "Gennaro Gattuso",
+        "type": "Prime",
+        "position": "DMF",
+        "rating": 99,
+        "playstyle": "Destroyer",
+        "startingBid": 1
+      },
+      {
+        "name": "Edgar Davids",
+        "type": "Prime",
+        "position": "DMF",
+        "rating": 100,
+        "playstyle": "Box-to-Box",
+        "startingBid": 1
+      },
+      {
+        "name": "Javier Mascherano",
+        "type": "Prime",
+        "position": "DMF",
+        "rating": 99,
+        "playstyle": "Destroyer",
+        "startingBid": 1
+      }
+    ]
+  },
+  "attackers": {
+    "strikers": [
+      {
+        "name": "Thierry Henry",
+        "type": "Prime",
+        "position": "CF",
+        "rating": 103,
+        "playstyle": "Goal Poacher",
+        "startingBid": 2
+      },
+      {
+        "name": "Ronaldo Nazário",
+        "type": "Prime",
+        "position": "CF",
+        "rating": 104,
+        "playstyle": "Goal Poacher",
+        "startingBid": 2
+      },
+      {
+        "name": "Pelé",
+        "type": "Prime",
+        "position": "CF",
+        "rating": 104,
+        "playstyle": "Fox in the Box",
+        "startingBid": 2
+      },
+      {
+        "name": "Robert Lewandowski",
+        "type": "Prime",
+        "position": "CF",
+        "rating": 102,
+        "playstyle": "Fox in the Box",
+        "startingBid": 2
+      },
+      {
+        "name": "Luis Suárez",
+        "type": "Prime",
+        "position": "CF",
+        "rating": 102,
+        "playstyle": "Goal Poacher",
+        "startingBid": 2
+      },
+      {
+        "name": "Andriy Shevchenko",
+        "type": "Prime",
+        "position": "CF",
+        "rating": 101,
+        "playstyle": "Goal Poacher",
+        "startingBid": 2
+      },
+      {
+        "name": "Samuel Eto'o",
+        "type": "Prime",
+        "position": "CF",
+        "rating": 102,
+        "playstyle": "Goal Poacher",
+        "startingBid": 2
+      },
+      {
+        "name": "Didier Drogba",
+        "type": "Prime",
+        "position": "CF",
+        "rating": 101,
+        "playstyle": "Target Man",
+        "startingBid": 2
+      },
+      {
+        "name": "Marco van Basten",
+        "type": "Prime",
+        "position": "CF",
+        "rating": 103,
+        "playstyle": "Fox in the Box",
+        "startingBid": 2
+      },
+      {
+        "name": "Erling Haaland",
+        "type": "Prime",
+        "position": "CF",
+        "rating": 102,
+        "playstyle": "Goal Poacher",
+        "startingBid": 2
+      },
+      {
+        "name": "Kylian Mbappé",
+        "type": "Prime",
+        "position": "CF",
+        "rating": 103,
+        "playstyle": "Goal Poacher",
+        "startingBid": 2
+      },
+      {
+        "name": "Harry Kane",
+        "type": "Prime",
+        "position": "CF",
+        "rating": 101,
+        "playstyle": "Deep-Lying Forward",
+        "startingBid": 2
+      },
+      {
+        "name": "Karim Benzema",
+        "type": "Prime",
+        "position": "CF",
+        "rating": 102,
+        "playstyle": "Deep-Lying Forward",
+        "startingBid": 2
+      },
+      {
+        "name": "Romário",
+        "type": "Prime",
+        "position": "CF",
+        "rating": 103,
+        "playstyle": "Fox in the Box",
+        "startingBid": 2
+      },
+      {
+        "name": "Zlatan Ibrahimović",
+        "type": "Prime",
+        "position": "CF",
+        "rating": 102,
+        "playstyle": "Target Man",
+        "startingBid": 2
+      }
+    ],
+    "wingers": [
+      {
+        "name": "Lionel Messi",
+        "type": "Prime",
+        "position": "RW",
+        "rating": 104,
+        "playstyle": "Roaming Flank",
+        "startingBid": 2
+      },
+      {
+        "name": "Cristiano Ronaldo",
+        "type": "Prime",
+        "position": "LW",
+        "rating": 104,
+        "playstyle": "Prolific Winger",
+        "startingBid": 2
+      },
+      {
+        "name": "Garrincha",
+        "type": "Prime",
+        "position": "RW",
+        "rating": 103,
+        "playstyle": "Prolific Winger",
+        "startingBid": 2
+      },
+      {
+        "name": "George Best",
+        "type": "Prime",
+        "position": "RW",
+        "rating": 102,
+        "playstyle": "Prolific Winger",
+        "startingBid": 2
+      },
+      {
+        "name": "Neymar",
+        "type": "Prime",
+        "position": "LW",
+        "rating": 102,
+        "playstyle": "Creative Playmaker",
+        "startingBid": 2
+      },
+      {
+        "name": "Mohamed Salah",
+        "type": "Prime",
+        "position": "RW",
+        "rating": 102,
+        "playstyle": "Prolific Winger",
+        "startingBid": 2
+      },
+      {
+        "name": "Gareth Bale",
+        "type": "Prime",
+        "position": "RW",
+        "rating": 101,
+        "playstyle": "Prolific Winger",
+        "startingBid": 2
+      },
+      {
+        "name": "Luís Figo",
+        "type": "Prime",
+        "position": "RW",
+        "rating": 101,
+        "playstyle": "Cross Specialist",
+        "startingBid": 2
+      },
+      {
+        "name": "Franck Ribéry",
+        "type": "Prime",
+        "position": "LW",
+        "rating": 100,
+        "playstyle": "Prolific Winger",
+        "startingBid": 1
+      },
+      {
+        "name": "Arjen Robben",
+        "type": "Prime",
+        "position": "RW",
+        "rating": 102,
+        "playstyle": "Roaming Flank",
+        "startingBid": 2
+      },
+      {
+        "name": "Eden Hazard",
+        "type": "Prime",
+        "position": "LW",
+        "rating": 100,
+        "playstyle": "Prolific Winger",
+        "startingBid": 1
+      },
+      {
+        "name": "Hristo Stoichkov",
+        "type": "Prime",
+        "position": "LW",
+        "rating": 101,
+        "playstyle": "Prolific Winger",
+        "startingBid": 2
+      },
+      {
+        "name": "Khvicha Kvaratskhelia",
+        "type": "Prime",
+        "position": "LW",
+        "rating": 99,
+        "playstyle": "Prolific Winger",
+        "startingBid": 1
+      },
+      {
+        "name": "Vinícius Júnior",
+        "type": "Prime",
+        "position": "LW",
+        "rating": 101,
+        "playstyle": "Prolific Winger",
+        "startingBid": 2
+      },
+      {
+        "name": "Lamine Yamal",
+        "type": "Prime",
+        "position": "RW",
+        "rating": 99,
+        "playstyle": "Creative Playmaker",
+        "startingBid": 1
+      },
+      {
+        "name": "Bukayo Saka",
+        "type": "Prime",
+        "position": "RW",
+        "rating": 99,
+        "playstyle": "Prolific Winger",
+        "startingBid": 1
+      },
+      {
+        "name": "Luis Díaz",
+        "type": "Prime",
+        "position": "LW",
+        "rating": 98,
+        "playstyle": "Prolific Winger",
+        "startingBid": 1
+      },
+      {
+        "name": "Ángel Di María",
+        "type": "Prime",
+        "position": "RW",
+        "rating": 100,
+        "playstyle": "Cross Specialist",
+        "startingBid": 1
+      },
+      {
+        "name": "Son Heung-min",
+        "type": "Prime",
+        "position": "LW",
+        "rating": 101,
+        "playstyle": "Prolific Winger",
+        "startingBid": 2
+      },
+      {
+        "name": "Sadio Mané",
+        "type": "Prime",
+        "position": "LW",
+        "rating": 100,
+        "playstyle": "Prolific Winger",
+        "startingBid": 1
+      }
+    ],
+    "wideMidfielders": [
+      {
+        "name": "Ryan Giggs",
+        "type": "Prime",
+        "position": "LM",
+        "rating": 100,
+        "playstyle": "Prolific Winger",
+        "startingBid": 1
+      },
+      {
+        "name": "Pavel Nedvěd",
+        "type": "Prime",
+        "position": "LM",
+        "rating": 101,
+        "playstyle": "Box-to-Box",
+        "startingBid": 2
+      },
+      {
+        "name": "Robert Pires",
+        "type": "Prime",
+        "position": "LM",
+        "rating": 99,
+        "playstyle": "Cross Specialist",
+        "startingBid": 1
+      },
+      {
+        "name": "Ivan Perišić",
+        "type": "Prime",
+        "position": "LM",
+        "rating": 99,
+        "playstyle": "Cross Specialist",
+        "startingBid": 1
+      },
+      {
+        "name": "Park Ji-sung",
+        "type": "Prime",
+        "position": "RM",
+        "rating": 97,
+        "playstyle": "Box-to-Box",
+        "startingBid": 1
+      },
+      {
+        "name": "Steve McManaman",
+        "type": "Prime",
+        "position": "RM",
+        "rating": 97,
+        "playstyle": "Cross Specialist",
+        "startingBid": 1
+      },
+      {
+        "name": "Harry Kewell",
+        "type": "Prime",
+        "position": "LM",
+        "rating": 98,
+        "playstyle": "Prolific Winger",
+        "startingBid": 1
+      },
+      {
+        "name": "Marc Overmars",
+        "type": "Prime",
+        "position": "LM",
+        "rating": 100,
+        "playstyle": "Prolific Winger",
+        "startingBid": 1
+      },
+      {
+        "name": "Joaquín",
+        "type": "Prime",
+        "position": "RM",
+        "rating": 97,
+        "playstyle": "Cross Specialist",
+        "startingBid": 1
+      },
+      {
+        "name": "Jesús Navas",
+        "type": "Prime",
+        "position": "RM",
+        "rating": 98,
+        "playstyle": "Cross Specialist",
+        "startingBid": 1
+      },
+      {
+        "name": "Dirk Kuyt",
+        "type": "Prime",
+        "position": "RM",
+        "rating": 98,
+        "playstyle": "Box-to-Box",
+        "startingBid": 1
+      },
+      {
+        "name": "Claudio Marchisio",
+        "type": "Prime",
+        "position": "RM",
+        "rating": 98,
+        "playstyle": "Box-to-Box",
+        "startingBid": 1
+      },
+      {
+        "name": "Juan Mata",
+        "type": "Prime",
+        "position": "RM",
+        "rating": 97,
+        "playstyle": "Creative Playmaker",
+        "startingBid": 1
+      },
+      {
+        "name": "Nani",
+        "type": "Prime",
+        "position": "RM",
+        "rating": 98,
+        "playstyle": "Prolific Winger",
+        "startingBid": 1
+      },
+      {
+        "name": "Aiden McGeady",
+        "type": "Prime",
+        "position": "LM",
+        "rating": 95,
+        "playstyle": "Prolific Winger",
+        "startingBid": 1
+      }
+    ]
+  }
+}
