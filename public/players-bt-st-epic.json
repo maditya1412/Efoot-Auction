@@ -1,0 +1,1521 @@
+{
+  "mode": "BT/ST/Epic",
+  "goalkeepers": [
+    {
+      "name": "Edwin van der Sar",
+      "type": "Epic",
+      "position": "GK",
+      "rating": 98,
+      "playstyle": "Offensive Goalkeeper",
+      "startingBid": 1,
+      "country": "Netherlands"
+    },
+    {
+      "name": "Petr Čech",
+      "type": "Epic",
+      "position": "GK",
+      "rating": 98,
+      "playstyle": "Defensive Goalkeeper",
+      "startingBid": 1,
+      "country": "Czechia"
+    },
+    {
+      "name": "Gianluigi Buffon",
+      "type": "Big Time",
+      "position": "GK",
+      "rating": 99,
+      "playstyle": "Defensive Goalkeeper",
+      "startingBid": 1,
+      "country": "Italy"
+    },
+    {
+      "name": "Peter Schmeichel",
+      "type": "Epic",
+      "position": "GK",
+      "rating": 97,
+      "playstyle": "Defensive Goalkeeper",
+      "startingBid": 1,
+      "country": "Denmark"
+    },
+    {
+      "name": "Gianluigi Donnarumma",
+      "type": "Show Time",
+      "position": "GK",
+      "rating": 96,
+      "playstyle": "Defensive Goalkeeper",
+      "startingBid": 1,
+      "country": "Italy"
+    },
+    {
+      "name": "Thibaut Courtois",
+      "type": "Show Time",
+      "position": "GK",
+      "rating": 97,
+      "playstyle": "Defensive Goalkeeper",
+      "startingBid": 1,
+      "country": "Belgium"
+    },
+    {
+      "name": "Manuel Neuer",
+      "type": "Big Time",
+      "position": "GK",
+      "rating": 98,
+      "playstyle": "Offensive Goalkeeper",
+      "startingBid": 1,
+      "country": "Germany"
+    },
+    {
+      "name": "Oliver Kahn",
+      "type": "Epic",
+      "position": "GK",
+      "rating": 97,
+      "playstyle": "Defensive Goalkeeper",
+      "startingBid": 1,
+      "country": "Germany"
+    },
+    {
+      "name": "Iker Casillas",
+      "type": "Big Time",
+      "position": "GK",
+      "rating": 97,
+      "playstyle": "Offensive Goalkeeper",
+      "startingBid": 1,
+      "country": "Spain"
+    },
+    {
+      "name": "Dida",
+      "type": "Epic",
+      "position": "GK",
+      "rating": 94,
+      "playstyle": "Offensive Goalkeeper",
+      "startingBid": 1,
+      "country": "Brazil"
+    },
+    {
+      "name": "David Seaman",
+      "type": "Epic",
+      "position": "GK",
+      "rating": 92,
+      "playstyle": "Defensive Goalkeeper",
+      "startingBid": 1,
+      "country": "England"
+    },
+    {
+      "name": "Alisson Becker",
+      "type": "Show Time",
+      "position": "GK",
+      "rating": 95,
+      "playstyle": "Offensive Goalkeeper",
+      "startingBid": 1,
+      "country": "Brazil"
+    },
+    {
+      "name": "David Raya",
+      "type": "Show Time",
+      "position": "GK",
+      "rating": 92,
+      "playstyle": "Offensive Goalkeeper",
+      "startingBid": 1,
+      "country": "Spain"
+    },
+    {
+      "name": "Joan García",
+      "type": "Show Time",
+      "position": "GK",
+      "rating": 89,
+      "playstyle": "Offensive Goalkeeper",
+      "startingBid": 1,
+      "country": "Spain"
+    },
+    {
+      "name": "Christian Abbiati",
+      "type": "Big Time",
+      "position": "GK",
+      "rating": 90,
+      "playstyle": "Defensive Goalkeeper",
+      "startingBid": 1,
+      "country": "Italy"
+    },
+    {
+      "name": "Hugo Lloris",
+      "type": "Big Time",
+      "position": "GK",
+      "rating": 92,
+      "playstyle": "Offensive Goalkeeper",
+      "startingBid": 1,
+      "country": "France"
+    }
+  ],
+  "defenders": {
+    "centreBacks": [
+      {
+        "name": "Paolo Maldini",
+        "type": "Big Time",
+        "position": "CB",
+        "rating": 100,
+        "playstyle": "Build Up",
+        "startingBid": 1,
+        "country": "Italy"
+      },
+      {
+        "name": "Franz Beckenbauer",
+        "type": "Epic",
+        "position": "CB",
+        "rating": 100,
+        "playstyle": "Build Up",
+        "startingBid": 1,
+        "country": "Germany"
+      },
+      {
+        "name": "Alessandro Nesta",
+        "type": "Epic",
+        "position": "CB",
+        "rating": 98,
+        "playstyle": "Destroyer",
+        "startingBid": 1,
+        "country": "Italy"
+      },
+      {
+        "name": "Franco Baresi",
+        "type": "Epic",
+        "position": "CB",
+        "rating": 99,
+        "playstyle": "Build Up",
+        "startingBid": 1,
+        "country": "Italy"
+      },
+      {
+        "name": "Fabio Cannavaro",
+        "type": "Big Time",
+        "position": "CB",
+        "rating": 98,
+        "playstyle": "Destroyer",
+        "startingBid": 1,
+        "country": "Italy"
+      },
+      {
+        "name": "Rio Ferdinand",
+        "type": "Epic",
+        "position": "CB",
+        "rating": 96,
+        "playstyle": "Build Up",
+        "startingBid": 1,
+        "country": "England"
+      },
+      {
+        "name": "Giorgio Chiellini",
+        "type": "Epic",
+        "position": "CB",
+        "rating": 96,
+        "playstyle": "Destroyer",
+        "startingBid": 1,
+        "country": "Italy"
+      },
+      {
+        "name": "Raphaël Varane",
+        "type": "Big Time",
+        "position": "CB",
+        "rating": 95,
+        "playstyle": "Build Up",
+        "startingBid": 1,
+        "country": "France"
+      },
+      {
+        "name": "Carles Puyol",
+        "type": "Epic",
+        "position": "CB",
+        "rating": 97,
+        "playstyle": "Destroyer",
+        "startingBid": 1,
+        "country": "Spain"
+      },
+      {
+        "name": "Sol Campbell",
+        "type": "Epic",
+        "position": "CB",
+        "rating": 94,
+        "playstyle": "Destroyer",
+        "startingBid": 1,
+        "country": "England"
+      },
+      {
+        "name": "Ronald Araújo",
+        "type": "Big Time",
+        "position": "CB",
+        "rating": 94,
+        "playstyle": "Destroyer",
+        "startingBid": 1,
+        "country": "Uruguay"
+      },
+      {
+        "name": "Virgil van Dijk",
+        "type": "Show Time",
+        "position": "CB",
+        "rating": 97,
+        "playstyle": "Build Up",
+        "startingBid": 1,
+        "country": "Netherlands"
+      },
+      {
+        "name": "Gabriel Magalhães",
+        "type": "Show Time",
+        "position": "CB",
+        "rating": 94,
+        "playstyle": "Destroyer",
+        "startingBid": 1,
+        "country": "Brazil"
+      },
+      {
+        "name": "Micky van de Ven",
+        "type": "Show Time",
+        "position": "CB",
+        "rating": 92,
+        "playstyle": "Build Up",
+        "startingBid": 1,
+        "country": "Netherlands"
+      },
+      {
+        "name": "William Saliba",
+        "type": "Show Time",
+        "position": "CB",
+        "rating": 95,
+        "playstyle": "Build Up",
+        "startingBid": 1,
+        "country": "France"
+      },
+      {
+        "name": "Leonardo Bonucci",
+        "type": "Big Time",
+        "position": "CB",
+        "rating": 94,
+        "playstyle": "Build Up",
+        "startingBid": 1,
+        "country": "Italy"
+      },
+      {
+        "name": "Alessandro Bastoni",
+        "type": "Show Time",
+        "position": "CB",
+        "rating": 94,
+        "playstyle": "Build Up",
+        "startingBid": 1,
+        "country": "Italy"
+      },
+      {
+        "name": "Pau Cubarsí",
+        "type": "Show Time",
+        "position": "CB",
+        "rating": 91,
+        "playstyle": "Build Up",
+        "startingBid": 1,
+        "country": "Spain"
+      },
+      {
+        "name": "Rúben Dias",
+        "type": "Show Time",
+        "position": "CB",
+        "rating": 94,
+        "playstyle": "Destroyer",
+        "startingBid": 1,
+        "country": "Portugal"
+      },
+      {
+        "name": "Matthijs de Ligt",
+        "type": "Big Time",
+        "position": "CB",
+        "rating": 92,
+        "playstyle": "Destroyer",
+        "startingBid": 1,
+        "country": "Netherlands"
+      },
+      {
+        "name": "Joško Gvardiol",
+        "type": "Show Time",
+        "position": "CB",
+        "rating": 93,
+        "playstyle": "Build Up",
+        "startingBid": 1,
+        "country": "Croatia"
+      },
+      {
+        "name": "Gerard Piqué",
+        "type": "Big Time",
+        "position": "CB",
+        "rating": 95,
+        "playstyle": "Build Up",
+        "startingBid": 1,
+        "country": "Spain"
+      },
+      {
+        "name": "Ronald Koeman",
+        "type": "Epic",
+        "position": "CB",
+        "rating": 96,
+        "playstyle": "Build Up",
+        "startingBid": 1,
+        "country": "Netherlands"
+      },
+      {
+        "name": "Rafael Márquez",
+        "type": "Big Time",
+        "position": "CB",
+        "rating": 93,
+        "playstyle": "Build Up",
+        "startingBid": 1,
+        "country": "Mexico"
+      },
+      {
+        "name": "Tony Adams",
+        "type": "Epic",
+        "position": "CB",
+        "rating": 93,
+        "playstyle": "Destroyer",
+        "startingBid": 1,
+        "country": "England"
+      },
+      {
+        "name": "Daniel Van Buyten",
+        "type": "Big Time",
+        "position": "CB",
+        "rating": 90,
+        "playstyle": "Destroyer",
+        "startingBid": 1,
+        "country": "Belgium"
+      },
+      {
+        "name": "Marc Guéhi",
+        "type": "Show Time",
+        "position": "CB",
+        "rating": 90,
+        "playstyle": "Build Up",
+        "startingBid": 1,
+        "country": "England"
+      },
+      {
+        "name": "Fikayo Tomori",
+        "type": "Show Time",
+        "position": "CB",
+        "rating": 90,
+        "playstyle": "Destroyer",
+        "startingBid": 1,
+        "country": "England"
+      },
+      {
+        "name": "Aldair",
+        "type": "Epic",
+        "position": "CB",
+        "rating": 92,
+        "playstyle": "Build Up",
+        "startingBid": 1,
+        "country": "Brazil"
+      },
+      {
+        "name": "Riccardo Ferri",
+        "type": "Big Time",
+        "position": "CB",
+        "rating": 89,
+        "playstyle": "Destroyer",
+        "startingBid": 1,
+        "country": "Italy"
+      }
+    ],
+    "wingbacks": [
+      {
+        "name": "Roberto Carlos",
+        "type": "Big Time",
+        "position": "LB",
+        "rating": 98,
+        "playstyle": "Offensive Full-back",
+        "startingBid": 1,
+        "country": "Brazil"
+      },
+      {
+        "name": "Marcelo",
+        "type": "Big Time",
+        "position": "LB",
+        "rating": 96,
+        "playstyle": "Offensive Full-back",
+        "startingBid": 1,
+        "country": "Brazil"
+      },
+      {
+        "name": "Alessandro Costacurta",
+        "type": "Epic",
+        "position": "LB",
+        "rating": 95,
+        "playstyle": "Defensive Full-back",
+        "startingBid": 1,
+        "country": "Italy"
+      },
+      {
+        "name": "Giovanni van Bronckhorst",
+        "type": "Epic",
+        "position": "LB",
+        "rating": 92,
+        "playstyle": "Offensive Full-back",
+        "startingBid": 1,
+        "country": "Netherlands"
+      },
+      {
+        "name": "Denis Irwin",
+        "type": "Epic",
+        "position": "LB",
+        "rating": 93,
+        "playstyle": "Offensive Full-back",
+        "startingBid": 1,
+        "country": "Ireland"
+      },
+      {
+        "name": "Nuno Mendes",
+        "type": "Show Time",
+        "position": "LB",
+        "rating": 94,
+        "playstyle": "Offensive Full-back",
+        "startingBid": 1,
+        "country": "Portugal"
+      },
+      {
+        "name": "Marc Cucurella",
+        "type": "Show Time",
+        "position": "LB",
+        "rating": 91,
+        "playstyle": "Offensive Full-back",
+        "startingBid": 1,
+        "country": "Spain"
+      },
+      {
+        "name": "Alphonso Davies",
+        "type": "Big Time",
+        "position": "LB",
+        "rating": 94,
+        "playstyle": "Offensive Full-back",
+        "startingBid": 1,
+        "country": "Canada"
+      },
+      {
+        "name": "Federico Dimarco",
+        "type": "Show Time",
+        "position": "LB",
+        "rating": 93,
+        "playstyle": "Cross Specialist",
+        "startingBid": 1,
+        "country": "Italy"
+      },
+      {
+        "name": "Alejandro Grimaldo",
+        "type": "Show Time",
+        "position": "LB",
+        "rating": 92,
+        "playstyle": "Cross Specialist",
+        "startingBid": 1,
+        "country": "Spain"
+      },
+      {
+        "name": "Lilian Thuram",
+        "type": "Epic",
+        "position": "RB",
+        "rating": 97,
+        "playstyle": "Defensive Full-back",
+        "startingBid": 1,
+        "country": "France"
+      },
+      {
+        "name": "Philipp Lahm",
+        "type": "Big Time",
+        "position": "RB",
+        "rating": 98,
+        "playstyle": "Defensive Full-back",
+        "startingBid": 1,
+        "country": "Germany"
+      },
+      {
+        "name": "Javier Zanetti",
+        "type": "Epic",
+        "position": "RB",
+        "rating": 97,
+        "playstyle": "Box-to-Box",
+        "startingBid": 1,
+        "country": "Argentina"
+      },
+      {
+        "name": "Giuseppe Bergomi",
+        "type": "Epic",
+        "position": "RB",
+        "rating": 95,
+        "playstyle": "Defensive Full-back",
+        "startingBid": 1,
+        "country": "Italy"
+      },
+      {
+        "name": "Cafu",
+        "type": "Big Time",
+        "position": "RB",
+        "rating": 97,
+        "playstyle": "Offensive Full-back",
+        "startingBid": 1,
+        "country": "Brazil"
+      },
+      {
+        "name": "Maicon",
+        "type": "Epic",
+        "position": "RB",
+        "rating": 95,
+        "playstyle": "Offensive Full-back",
+        "startingBid": 1,
+        "country": "Brazil"
+      },
+      {
+        "name": "Achraf Hakimi",
+        "type": "Show Time",
+        "position": "RB",
+        "rating": 95,
+        "playstyle": "Offensive Full-back",
+        "startingBid": 1,
+        "country": "Morocco"
+      },
+      {
+        "name": "Juliano Belletti",
+        "type": "Big Time",
+        "position": "RB",
+        "rating": 91,
+        "playstyle": "Offensive Full-back",
+        "startingBid": 1,
+        "country": "Brazil"
+      },
+      {
+        "name": "Aaron Wan-Bissaka",
+        "type": "Show Time",
+        "position": "RB",
+        "rating": 90,
+        "playstyle": "Defensive Full-back",
+        "startingBid": 1,
+        "country": "Democratic Republic of the Congo"
+      },
+      {
+        "name": "Takehiro Tomiyasu",
+        "type": "Big Time",
+        "position": "RB",
+        "rating": 90,
+        "playstyle": "Defensive Full-back",
+        "startingBid": 1,
+        "country": "Japan"
+      }
+    ]
+  },
+  "midfielders": {
+    "cmf": [
+      {
+        "name": "Lothar Matthäus",
+        "type": "Big Time",
+        "position": "CMF",
+        "rating": 99,
+        "playstyle": "Box-to-Box",
+        "startingBid": 1,
+        "country": "Germany"
+      },
+      {
+        "name": "Clarence Seedorf",
+        "type": "Epic",
+        "position": "CMF",
+        "rating": 96,
+        "playstyle": "Box-to-Box",
+        "startingBid": 1,
+        "country": "Netherlands"
+      },
+      {
+        "name": "Steven Gerrard",
+        "type": "Big Time",
+        "position": "CMF",
+        "rating": 97,
+        "playstyle": "Box-to-Box",
+        "startingBid": 1,
+        "country": "England"
+      },
+      {
+        "name": "Xavi",
+        "type": "Epic",
+        "position": "CMF",
+        "rating": 98,
+        "playstyle": "Orchestrator",
+        "startingBid": 1,
+        "country": "Spain"
+      },
+      {
+        "name": "Luka Modrić",
+        "type": "Big Time",
+        "position": "CMF",
+        "rating": 98,
+        "playstyle": "Orchestrator",
+        "startingBid": 1,
+        "country": "Croatia"
+      },
+      {
+        "name": "Paul Scholes",
+        "type": "Epic",
+        "position": "CMF",
+        "rating": 96,
+        "playstyle": "Orchestrator",
+        "startingBid": 1,
+        "country": "England"
+      },
+      {
+        "name": "Frank Lampard",
+        "type": "Epic",
+        "position": "CMF",
+        "rating": 96,
+        "playstyle": "Hole Player",
+        "startingBid": 1,
+        "country": "England"
+      },
+      {
+        "name": "Pedri",
+        "type": "Show Time",
+        "position": "CMF",
+        "rating": 95,
+        "playstyle": "Creative Playmaker",
+        "startingBid": 1,
+        "country": "Spain"
+      },
+      {
+        "name": "Jude Bellingham",
+        "type": "Show Time",
+        "position": "CMF",
+        "rating": 96,
+        "playstyle": "Hole Player",
+        "startingBid": 1,
+        "country": "England"
+      },
+      {
+        "name": "Federico Valverde",
+        "type": "Show Time",
+        "position": "CMF",
+        "rating": 95,
+        "playstyle": "Box-to-Box",
+        "startingBid": 1,
+        "country": "Uruguay"
+      },
+      {
+        "name": "Nicolò Barella",
+        "type": "Show Time",
+        "position": "CMF",
+        "rating": 94,
+        "playstyle": "Box-to-Box",
+        "startingBid": 1,
+        "country": "Italy"
+      },
+      {
+        "name": "Frenkie de Jong",
+        "type": "Big Time",
+        "position": "CMF",
+        "rating": 94,
+        "playstyle": "Orchestrator",
+        "startingBid": 1,
+        "country": "Netherlands"
+      },
+      {
+        "name": "Vitinha",
+        "type": "Show Time",
+        "position": "CMF",
+        "rating": 94,
+        "playstyle": "Orchestrator",
+        "startingBid": 1,
+        "country": "Portugal"
+      },
+      {
+        "name": "Ryan Gravenberch",
+        "type": "Show Time",
+        "position": "CMF",
+        "rating": 92,
+        "playstyle": "Box-to-Box",
+        "startingBid": 1,
+        "country": "Netherlands"
+      },
+      {
+        "name": "Gavi",
+        "type": "Big Time",
+        "position": "CMF",
+        "rating": 91,
+        "playstyle": "Box-to-Box",
+        "startingBid": 1,
+        "country": "Spain"
+      },
+      {
+        "name": "Thiago Alcântara",
+        "type": "Big Time",
+        "position": "CMF",
+        "rating": 93,
+        "playstyle": "Orchestrator",
+        "startingBid": 1,
+        "country": "Spain"
+      },
+      {
+        "name": "Deco",
+        "type": "Epic",
+        "position": "CMF",
+        "rating": 94,
+        "playstyle": "Creative Playmaker",
+        "startingBid": 1,
+        "country": "Portugal"
+      },
+      {
+        "name": "Juan Sebastián Verón",
+        "type": "Epic",
+        "position": "CMF",
+        "rating": 93,
+        "playstyle": "Orchestrator",
+        "startingBid": 1,
+        "country": "Argentina"
+      },
+      {
+        "name": "Scott McTominay",
+        "type": "Show Time",
+        "position": "CMF",
+        "rating": 90,
+        "playstyle": "Box-to-Box",
+        "startingBid": 1,
+        "country": "Scotland"
+      },
+      {
+        "name": "Manu Koné",
+        "type": "Big Time",
+        "position": "CMF",
+        "rating": 89,
+        "playstyle": "Box-to-Box",
+        "startingBid": 1,
+        "country": "France"
+      }
+    ],
+    "amf": [
+      {
+        "name": "Ruud Gullit",
+        "type": "Big Time",
+        "position": "AMF",
+        "rating": 99,
+        "playstyle": "Hole Player",
+        "startingBid": 1,
+        "country": "Netherlands"
+      },
+      {
+        "name": "Johan Cruyff",
+        "type": "Epic",
+        "position": "AMF",
+        "rating": 100,
+        "playstyle": "Hole Player",
+        "startingBid": 1,
+        "country": "Netherlands"
+      },
+      {
+        "name": "Diego Maradona",
+        "type": "Big Time",
+        "position": "AMF",
+        "rating": 100,
+        "playstyle": "Classic No. 10",
+        "startingBid": 1,
+        "country": "Argentina"
+      },
+      {
+        "name": "Kaká",
+        "type": "Epic",
+        "position": "AMF",
+        "rating": 98,
+        "playstyle": "Hole Player",
+        "startingBid": 1,
+        "country": "Brazil"
+      },
+      {
+        "name": "Michel Platini",
+        "type": "Epic",
+        "position": "AMF",
+        "rating": 98,
+        "playstyle": "Creative Playmaker",
+        "startingBid": 1,
+        "country": "France"
+      },
+      {
+        "name": "Roberto Baggio",
+        "type": "Big Time",
+        "position": "AMF",
+        "rating": 97,
+        "playstyle": "Creative Playmaker",
+        "startingBid": 1,
+        "country": "Italy"
+      },
+      {
+        "name": "Zico",
+        "type": "Epic",
+        "position": "AMF",
+        "rating": 97,
+        "playstyle": "Classic No. 10",
+        "startingBid": 1,
+        "country": "Brazil"
+      },
+      {
+        "name": "Wesley Sneijder",
+        "type": "Big Time",
+        "position": "AMF",
+        "rating": 95,
+        "playstyle": "Creative Playmaker",
+        "startingBid": 1,
+        "country": "Netherlands"
+      },
+      {
+        "name": "Rivaldo",
+        "type": "Epic",
+        "position": "AMF",
+        "rating": 96,
+        "playstyle": "Creative Playmaker",
+        "startingBid": 1,
+        "country": "Brazil"
+      },
+      {
+        "name": "Francesco Totti",
+        "type": "Big Time",
+        "position": "AMF",
+        "rating": 96,
+        "playstyle": "Classic No. 10",
+        "startingBid": 1,
+        "country": "Italy"
+      },
+      {
+        "name": "Kevin De Bruyne",
+        "type": "Show Time",
+        "position": "AMF",
+        "rating": 97,
+        "playstyle": "Creative Playmaker",
+        "startingBid": 1,
+        "country": "Belgium"
+      },
+      {
+        "name": "Bruno Fernandes",
+        "type": "Show Time",
+        "position": "AMF",
+        "rating": 94,
+        "playstyle": "Creative Playmaker",
+        "startingBid": 1,
+        "country": "Portugal"
+      },
+      {
+        "name": "Cole Palmer",
+        "type": "Show Time",
+        "position": "AMF",
+        "rating": 94,
+        "playstyle": "Creative Playmaker",
+        "startingBid": 1,
+        "country": "England"
+      },
+      {
+        "name": "Martin Ødegaard",
+        "type": "Show Time",
+        "position": "AMF",
+        "rating": 94,
+        "playstyle": "Creative Playmaker",
+        "startingBid": 1,
+        "country": "Norway"
+      },
+      {
+        "name": "Jay-Jay Okocha",
+        "type": "Epic",
+        "position": "AMF",
+        "rating": 93,
+        "playstyle": "Creative Playmaker",
+        "startingBid": 1,
+        "country": "Nigeria"
+      },
+      {
+        "name": "Guti",
+        "type": "Big Time",
+        "position": "AMF",
+        "rating": 92,
+        "playstyle": "Creative Playmaker",
+        "startingBid": 1,
+        "country": "Spain"
+      },
+      {
+        "name": "Rui Costa",
+        "type": "Epic",
+        "position": "AMF",
+        "rating": 94,
+        "playstyle": "Classic No. 10",
+        "startingBid": 1,
+        "country": "Portugal"
+      },
+      {
+        "name": "Tomáš Rosický",
+        "type": "Epic",
+        "position": "AMF",
+        "rating": 91,
+        "playstyle": "Hole Player",
+        "startingBid": 1,
+        "country": "Czechia"
+      },
+      {
+        "name": "Hidetoshi Nakata",
+        "type": "Big Time",
+        "position": "AMF",
+        "rating": 91,
+        "playstyle": "Hole Player",
+        "startingBid": 1,
+        "country": "Japan"
+      },
+      {
+        "name": "Paulo Dybala",
+        "type": "Show Time",
+        "position": "AMF",
+        "rating": 92,
+        "playstyle": "Creative Playmaker",
+        "startingBid": 1,
+        "country": "Argentina"
+      }
+    ],
+    "dmf": [
+      {
+        "name": "Patrick Vieira",
+        "type": "Big Time",
+        "position": "DMF",
+        "rating": 99,
+        "playstyle": "Destroyer",
+        "startingBid": 1,
+        "country": "France"
+      },
+      {
+        "name": "Frank Rijkaard",
+        "type": "Epic",
+        "position": "DMF",
+        "rating": 98,
+        "playstyle": "Anchor Man",
+        "startingBid": 1,
+        "country": "Netherlands"
+      },
+      {
+        "name": "Rodri",
+        "type": "Show Time",
+        "position": "DMF",
+        "rating": 97,
+        "playstyle": "Anchor Man",
+        "startingBid": 1,
+        "country": "Spain"
+      },
+      {
+        "name": "Claude Makélélé",
+        "type": "Epic",
+        "position": "DMF",
+        "rating": 96,
+        "playstyle": "Destroyer",
+        "startingBid": 1,
+        "country": "France"
+      },
+      {
+        "name": "Edgar Davids",
+        "type": "Epic",
+        "position": "DMF",
+        "rating": 95,
+        "playstyle": "Destroyer",
+        "startingBid": 1,
+        "country": "Netherlands"
+      },
+      {
+        "name": "Andrea Pirlo",
+        "type": "Big Time",
+        "position": "DMF",
+        "rating": 97,
+        "playstyle": "Orchestrator",
+        "startingBid": 1,
+        "country": "Italy"
+      },
+      {
+        "name": "Declan Rice",
+        "type": "Show Time",
+        "position": "DMF",
+        "rating": 94,
+        "playstyle": "Box-to-Box",
+        "startingBid": 1,
+        "country": "England"
+      },
+      {
+        "name": "Joshua Kimmich",
+        "type": "Big Time",
+        "position": "DMF",
+        "rating": 94,
+        "playstyle": "Orchestrator",
+        "startingBid": 1,
+        "country": "Germany"
+      },
+      {
+        "name": "Moisés Caicedo",
+        "type": "Show Time",
+        "position": "DMF",
+        "rating": 93,
+        "playstyle": "Destroyer",
+        "startingBid": 1,
+        "country": "Ecuador"
+      },
+      {
+        "name": "Xabi Alonso",
+        "type": "Epic",
+        "position": "DMF",
+        "rating": 95,
+        "playstyle": "Orchestrator",
+        "startingBid": 1,
+        "country": "Spain"
+      }
+    ]
+  },
+  "attackers": {
+    "strikers": [
+      {
+        "name": "Thierry Henry",
+        "type": "Big Time",
+        "position": "CF",
+        "rating": 99,
+        "playstyle": "Goal Poacher",
+        "startingBid": 1,
+        "country": "France"
+      },
+      {
+        "name": "Karl-Heinz Rummenigge",
+        "type": "Epic",
+        "position": "CF",
+        "rating": 98,
+        "playstyle": "Goal Poacher",
+        "startingBid": 1,
+        "country": "Germany"
+      },
+      {
+        "name": "Andriy Shevchenko",
+        "type": "Epic",
+        "position": "CF",
+        "rating": 97,
+        "playstyle": "Goal Poacher",
+        "startingBid": 1,
+        "country": "Ukraine"
+      },
+      {
+        "name": "Marco van Basten",
+        "type": "Epic",
+        "position": "CF",
+        "rating": 99,
+        "playstyle": "Fox in the Box",
+        "startingBid": 1,
+        "country": "Netherlands"
+      },
+      {
+        "name": "Romário",
+        "type": "Epic",
+        "position": "CF",
+        "rating": 98,
+        "playstyle": "Fox in the Box",
+        "startingBid": 1,
+        "country": "Brazil"
+      },
+      {
+        "name": "Samuel Eto'o",
+        "type": "Big Time",
+        "position": "CF",
+        "rating": 97,
+        "playstyle": "Goal Poacher",
+        "startingBid": 1,
+        "country": "Cameroon"
+      },
+      {
+        "name": "Pelé",
+        "type": "Big Time",
+        "position": "CF",
+        "rating": 100,
+        "playstyle": "Deep-Lying Forward",
+        "startingBid": 1,
+        "country": "Brazil"
+      },
+      {
+        "name": "Zlatan Ibrahimović",
+        "type": "Big Time",
+        "position": "CF",
+        "rating": 96,
+        "playstyle": "Target Man",
+        "startingBid": 1,
+        "country": "Sweden"
+      },
+      {
+        "name": "Kylian Mbappé",
+        "type": "Show Time",
+        "position": "CF",
+        "rating": 98,
+        "playstyle": "Goal Poacher",
+        "startingBid": 1,
+        "country": "France"
+      },
+      {
+        "name": "Erling Haaland",
+        "type": "Show Time",
+        "position": "CF",
+        "rating": 97,
+        "playstyle": "Fox in the Box",
+        "startingBid": 1,
+        "country": "Norway"
+      },
+      {
+        "name": "Cristiano Ronaldo",
+        "type": "Show Time",
+        "position": "CF",
+        "rating": 99,
+        "playstyle": "Goal Poacher",
+        "startingBid": 1,
+        "country": "Portugal"
+      },
+      {
+        "name": "Luis Suárez",
+        "type": "Show Time",
+        "position": "CF",
+        "rating": 96,
+        "playstyle": "Goal Poacher",
+        "startingBid": 1,
+        "country": "Uruguay"
+      },
+      {
+        "name": "Adriano",
+        "type": "Big Time",
+        "position": "CF",
+        "rating": 95,
+        "playstyle": "Fox in the Box",
+        "startingBid": 1,
+        "country": "Brazil"
+      },
+      {
+        "name": "Didier Drogba",
+        "type": "Epic",
+        "position": "CF",
+        "rating": 96,
+        "playstyle": "Target Man",
+        "startingBid": 1,
+        "country": "Côte d’Ivoire"
+      },
+      {
+        "name": "Ruud van Nistelrooij",
+        "type": "Epic",
+        "position": "CF",
+        "rating": 95,
+        "playstyle": "Fox in the Box",
+        "startingBid": 1,
+        "country": "Netherlands"
+      }
+    ],
+    "wingers": [
+      {
+        "name": "Ronaldinho Gaúcho",
+        "type": "Big Time",
+        "position": "LW",
+        "rating": 99,
+        "playstyle": "Creative Playmaker",
+        "startingBid": 1,
+        "country": "Brazil"
+      },
+      {
+        "name": "Neymar Jr",
+        "type": "Big Time",
+        "position": "LW",
+        "rating": 97,
+        "playstyle": "Creative Playmaker",
+        "startingBid": 1,
+        "country": "Brazil"
+      },
+      {
+        "name": "Eden Hazard",
+        "type": "Epic",
+        "position": "LW",
+        "rating": 96,
+        "playstyle": "Prolific Winger",
+        "startingBid": 1,
+        "country": "Belgium"
+      },
+      {
+        "name": "Franck Ribéry",
+        "type": "Epic",
+        "position": "LW",
+        "rating": 96,
+        "playstyle": "Prolific Winger",
+        "startingBid": 1,
+        "country": "France"
+      },
+      {
+        "name": "Vinícius Júnior",
+        "type": "Show Time",
+        "position": "LW",
+        "rating": 97,
+        "playstyle": "Prolific Winger",
+        "startingBid": 1,
+        "country": "Brazil"
+      },
+      {
+        "name": "Khvicha Kvaratskhelia",
+        "type": "Show Time",
+        "position": "LW",
+        "rating": 94,
+        "playstyle": "Prolific Winger",
+        "startingBid": 1,
+        "country": "Georgia"
+      },
+      {
+        "name": "Raphinha",
+        "type": "Show Time",
+        "position": "LW",
+        "rating": 94,
+        "playstyle": "Roaming Flank",
+        "startingBid": 1,
+        "country": "Brazil"
+      },
+      {
+        "name": "Cody Gakpo",
+        "type": "Show Time",
+        "position": "LW",
+        "rating": 91,
+        "playstyle": "Prolific Winger",
+        "startingBid": 1,
+        "country": "Netherlands"
+      },
+      {
+        "name": "Jérémy Doku",
+        "type": "Show Time",
+        "position": "LW",
+        "rating": 90,
+        "playstyle": "Prolific Winger",
+        "startingBid": 1,
+        "country": "Belgium"
+      },
+      {
+        "name": "Sadio Mané",
+        "type": "Big Time",
+        "position": "LW",
+        "rating": 94,
+        "playstyle": "Prolific Winger",
+        "startingBid": 1,
+        "country": "Senegal"
+      },
+      {
+        "name": "Lionel Messi",
+        "type": "Big Time",
+        "position": "RW",
+        "rating": 100,
+        "playstyle": "Roaming Flank",
+        "startingBid": 1,
+        "country": "Argentina"
+      },
+      {
+        "name": "George Best",
+        "type": "Epic",
+        "position": "RW",
+        "rating": 98,
+        "playstyle": "Prolific Winger",
+        "startingBid": 1,
+        "country": "Northern Ireland"
+      },
+      {
+        "name": "Gareth Bale",
+        "type": "Epic",
+        "position": "RW",
+        "rating": 96,
+        "playstyle": "Prolific Winger",
+        "startingBid": 1,
+        "country": "Wales"
+      },
+      {
+        "name": "Mohamed Salah",
+        "type": "Show Time",
+        "position": "RW",
+        "rating": 97,
+        "playstyle": "Roaming Flank",
+        "startingBid": 1,
+        "country": "Egypt"
+      },
+      {
+        "name": "Lamine Yamal",
+        "type": "Show Time",
+        "position": "RW",
+        "rating": 95,
+        "playstyle": "Creative Playmaker",
+        "startingBid": 1,
+        "country": "Spain"
+      },
+      {
+        "name": "Ousmane Dembélé",
+        "type": "Show Time",
+        "position": "RW",
+        "rating": 95,
+        "playstyle": "Prolific Winger",
+        "startingBid": 1,
+        "country": "France"
+      },
+      {
+        "name": "Bukayo Saka",
+        "type": "Show Time",
+        "position": "RW",
+        "rating": 94,
+        "playstyle": "Prolific Winger",
+        "startingBid": 1,
+        "country": "England"
+      },
+      {
+        "name": "Désiré Doué",
+        "type": "Show Time",
+        "position": "RW",
+        "rating": 91,
+        "playstyle": "Creative Playmaker",
+        "startingBid": 1,
+        "country": "France"
+      },
+      {
+        "name": "Federico Chiesa",
+        "type": "Big Time",
+        "position": "RW",
+        "rating": 91,
+        "playstyle": "Prolific Winger",
+        "startingBid": 1,
+        "country": "Italy"
+      },
+      {
+        "name": "James Rodríguez",
+        "type": "Big Time",
+        "position": "RW",
+        "rating": 92,
+        "playstyle": "Creative Playmaker",
+        "startingBid": 1,
+        "country": "Colombia"
+      }
+    ],
+    "wideMidfielders": [
+      {
+        "name": "Andrés Iniesta",
+        "type": "Big Time",
+        "position": "LM",
+        "rating": 98,
+        "playstyle": "Creative Playmaker",
+        "startingBid": 1,
+        "country": "Spain"
+      },
+      {
+        "name": "Pavel Nedvěd",
+        "type": "Epic",
+        "position": "LM",
+        "rating": 97,
+        "playstyle": "Box-to-Box",
+        "startingBid": 1,
+        "country": "Czechia"
+      },
+      {
+        "name": "Marco Reus",
+        "type": "Show Time",
+        "position": "LM",
+        "rating": 94,
+        "playstyle": "Hole Player",
+        "startingBid": 1,
+        "country": "Germany"
+      },
+      {
+        "name": "Robert Pirès",
+        "type": "Epic",
+        "position": "LM",
+        "rating": 94,
+        "playstyle": "Creative Playmaker",
+        "startingBid": 1,
+        "country": "France"
+      },
+      {
+        "name": "Zé Roberto",
+        "type": "Big Time",
+        "position": "LM",
+        "rating": 93,
+        "playstyle": "Box-to-Box",
+        "startingBid": 1,
+        "country": "Brazil"
+      },
+      {
+        "name": "Park Ji-sung",
+        "type": "Big Time",
+        "position": "LM",
+        "rating": 93,
+        "playstyle": "Box-to-Box",
+        "startingBid": 1,
+        "country": "South Korea"
+      },
+      {
+        "name": "Leandro Trossard",
+        "type": "Show Time",
+        "position": "LM",
+        "rating": 90,
+        "playstyle": "Roaming Flank",
+        "startingBid": 1,
+        "country": "Belgium"
+      },
+      {
+        "name": "Luís Figo",
+        "type": "Big Time",
+        "position": "RM",
+        "rating": 97,
+        "playstyle": "Prolific Winger",
+        "startingBid": 1,
+        "country": "Portugal"
+      },
+      {
+        "name": "David Beckham",
+        "type": "Big Time",
+        "position": "RM",
+        "rating": 97,
+        "playstyle": "Cross Specialist",
+        "startingBid": 1,
+        "country": "England"
+      },
+      {
+        "name": "Roberto Donadoni",
+        "type": "Epic",
+        "position": "RM",
+        "rating": 94,
+        "playstyle": "Prolific Winger",
+        "startingBid": 1,
+        "country": "Italy"
+      },
+      {
+        "name": "Fredrik Ljungberg",
+        "type": "Epic",
+        "position": "RM",
+        "rating": 93,
+        "playstyle": "Hole Player",
+        "startingBid": 1,
+        "country": "Sweden"
+      },
+      {
+        "name": "Ludovic Giuly",
+        "type": "Epic",
+        "position": "RM",
+        "rating": 91,
+        "playstyle": "Prolific Winger",
+        "startingBid": 1,
+        "country": "France"
+      },
+      {
+        "name": "Bryan Mbeumo",
+        "type": "Show Time",
+        "position": "RM",
+        "rating": 91,
+        "playstyle": "Roaming Flank",
+        "startingBid": 1,
+        "country": "Cameroon"
+      },
+      {
+        "name": "Lee Kang-in",
+        "type": "Show Time",
+        "position": "RM",
+        "rating": 90,
+        "playstyle": "Creative Playmaker",
+        "startingBid": 1,
+        "country": "South Korea"
+      },
+      {
+        "name": "Takefusa Kubo",
+        "type": "Show Time",
+        "position": "RM",
+        "rating": 91,
+        "playstyle": "Prolific Winger",
+        "startingBid": 1,
+        "country": "Japan"
+      }
+    ]
+  }
+}
