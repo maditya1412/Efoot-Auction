@@ -1,0 +1,323 @@
+const socket = io();
+const $ = (id) => document.getElementById(id);
+const formations = ["3-5-2","3-4-2-1","3-4-3","4-3-3","4-3-2-1","4-2-3-1","4-1-2-1-2","4-4-2","4-5-1","5-4-1","5-3-2"];
+const tactics = [
+  ["Tiki Taka","Short passing and patient possession."],
+  ["Counter Attack","Fast transitions into space."],
+  ["Long Ball","Direct service and early runs."],
+  ["Out Wide","Width, crosses and wing play."]
+];
+let roomState = null, roomCode = "", managerId = "", myName = "", chosenFormation = "", chosenTactic = "", countdownHandle = null;
+let saved = JSON.parse(sessionStorage.getItem("efoot-session") || "null");
+const inviteCode = new URLSearchParams(location.search).get("room");
+if (inviteCode) {
+  $("joinForm").elements.code.value = inviteCode.toUpperCase();
+  $("createForm").hidden = true;
+}
+function applyTheme(theme) {
+  const dark = theme === "dark"; document.body.dataset.theme = dark ? "dark" : "light";
+  const button = $("themeToggle"); button.textContent = dark ? "Light mode" : "Dark mode";
+  button.setAttribute("aria-pressed", String(dark)); button.setAttribute("aria-label", "Switch to " + (dark ? "light" : "dark") + " mode");
+  localStorage.setItem("efoot-theme", dark ? "dark" : "light");
+}
+applyTheme(localStorage.getItem("efoot-theme") || "dark");
+$("themeToggle").addEventListener("click", () => applyTheme(document.body.dataset.theme === "dark" ? "light" : "dark"));
+function returnToEntry(message) {
+  sessionStorage.removeItem("efoot-session"); saved = null; clearInterval(countdownHandle);
+  roomCode = ""; managerId = ""; myName = ""; roomState = null;
+  $("room").hidden = true; $("entry").hidden = false; $("createForm").hidden = false;
+  $("joinForm").elements.code.value = ""; $("entryNotice").textContent = message;
+  history.replaceState(null, "", location.pathname);
+}
+socket.on("kicked", () => returnToEntry("The host removed you from the room."));
+socket.on("room-closed", () => returnToEntry("The host closed the room."));
+socket.on("connect", () => {
+  $("connection").textContent = "Connected";
+  $("liveDot").classList.add("on");
+  if (saved?.code && saved?.managerId) {
+    socket.emit("reconnect-room", saved, (response) => {
+      if (response?.ok) { roomCode = response.code; managerId = response.managerId; $("entry").hidden = true; $("room").hidden = false; }
+      else returnToEntry("Your room is no longer available. Create or join another room.");
+    });
+  }
+});
+socket.on("disconnect", () => { $("connection").textContent = "Reconnecting…"; $("liveDot").classList.remove("on"); });
+socket.on("notice", (message) => { $("bidNotice").textContent = message; $("entryNotice").textContent = message; });
+socket.on("state", (state) => {
+  roomState = state; roomCode = state.code;
+  $("entry").hidden = true; $("room").hidden = false;
+  $("roomCode").textContent = state.code;
+  $("auctionRoomTag").textContent = `ROOM ${state.code}`;
+  $("cardMode").textContent = `${({prime:"PRIME",btstEpic:"BIG TIME · SHOW TIME · EPIC",standard:"STANDARD"})[state.mode] || "PRIME"} · UP FOR AUCTION`;
+  const me = state.managers.find(m => m.id === managerId);
+  if (me) myName = me.name;
+  $("managerCount").textContent = `${state.managers.length} / 8`;
+  renderManagers(state.managers, me);
+  $("leaveRoomButton").hidden = !me?.isHost;
+  const stage = state.status;
+  $("lobbyView").hidden = !["lobby","formation"].includes(stage);
+  $("formationPanel").hidden = stage !== "formation";
+  $("auctionView").hidden = stage !== "auction";
+  $("tacticsView").hidden = stage !== "tactics";
+  $("simulationView").hidden = stage !== "simulation";
+  $("resultsView").hidden = stage !== "finished";
+  $("stageLabel").textContent = ({ lobby:"ROOM LOBBY", formation:"FORMATION LOCK-IN", auction:"LIVE AUCTION", tactics:"TACTICS ROOM", simulation:"LIVE SIMULATION", finished:"TOURNAMENT COMPLETE" })[stage] || "ROOM";
+  $("stageTitle").textContent = ({ lobby:"Managers are arriving.", formation:"Choose your shape.", auction:"The market is open.", tactics:"Review the teams before kickoff.", simulation:"Every result moves the table.", finished:"The final whistle." })[stage];
+  $("stageDesc").textContent = ({ lobby:"Share the invite link and get your league together.", formation:"Pick your formation and watch the rest of the room get ready.", auction:"Every accepted bid restarts the ten second clock.", tactics:"Choose your playstyle, review every lineup, and mark your team ready.", simulation:"Watch each fixture and follow the table as it changes.", finished:"Here’s how the simulated tournament finished." })[stage];
+  $("formationStart").hidden = !(stage === "lobby" && me?.isHost);
+  $("formationStart").disabled = state.managers.length < 2;
+  $("auctionStart").hidden = !(stage === "formation" && me?.isHost);
+  $("auctionStart").disabled = state.managers.length < 2 || state.managers.some(manager => !manager.formation);
+  $("formationState").textContent = state.managers.every(m => m.formation) ? "Every manager has chosen. The host can start the auction." : "Waiting for every manager to choose a formation.";
+  if (stage === "auction") renderAuction(state, me);
+  if (stage === "tactics") renderTactics(state, me);
+  if (stage === "simulation" && state.simulation) renderSimulation(state, me);
+  if (stage === "finished" && state.results) renderResults(state.results);
+});
+function renderManagers(managers, me) {
+  const list = $("managerList"); list.replaceChildren();
+  managers.forEach((m, i) => {
+    const li = document.createElement("li"); li.className = "manager-row";
+    li.innerHTML = `<span class="avatar"></span><div><strong></strong><br><small></small></div><span class="money"></span>`;
+    li.querySelector(".avatar").textContent = m.name.slice(0,1).toUpperCase();
+    li.querySelector("strong").textContent = m.name + (m.id === managerId ? " · YOU" : "");
+    li.querySelector("small").textContent = m.formation ? `Formation ${m.formation}${m.ready ? " · READY" : ""}` : (m.connected ? (m.isHost ? "HOST" : "IN THE ROOM") : "RECONNECTING");
+    li.querySelector(".money").textContent = m.formation ? (m.squad.length + " / 11") : "100 CR";
+    if (me?.isHost && ["lobby", "formation"].includes(roomState?.status) && m.id !== me.id) {
+      li.classList.add("can-kick"); const kick = document.createElement("button"); kick.type = "button"; kick.className = "kick-button";
+      kick.dataset.kickManager = m.id; kick.textContent = "Kick"; kick.setAttribute("aria-label", "Remove " + m.name + " from the room"); li.append(kick);
+    }
+    list.append(li);
+  });
+  $("formationGrid").replaceChildren();
+  formations.forEach(f => {
+    const b = document.createElement("button"); b.type = "button"; b.className = "formation-choice" + (me?.formation === f || chosenFormation === f ? " selected" : ""); b.textContent = f;
+    b.disabled = !!me?.formation; b.onclick = () => { chosenFormation = f; socket.emit("formation", {formation:f}); }; $("formationGrid").append(b);
+  });
+}
+function positionPhase(position) {
+  if (position === "GK") return "GK";
+  if (["CB", "LB", "RB"].includes(position)) return "DEF";
+  if (["CMF", "AMF", "DMF"].includes(position)) return "MID";
+  return "ATT";
+}
+function playerPhase(player) { return player.phase || positionPhase(player.position); }
+function renderTeamSheet(manager) {
+  const card = document.createElement("article");
+  card.className = "team-sheet-card";
+  const header = document.createElement("div");
+  header.className = "team-sheet-header";
+  const title = document.createElement("h3");
+  title.textContent = manager.name + (manager.id === managerId ? " · YOU" : "");
+  const meta = document.createElement("span");
+  meta.textContent = `${manager.formation || "No formation"} · ${(manager.squad || []).length}/11`;
+  header.append(title, meta);
+  card.append(header);
+  const tactic = document.createElement("p");
+  tactic.className = "team-sheet-tactic";
+  tactic.textContent = `Playstyle: ${manager.tactic || "Choose after the auction"}`;
+  card.append(tactic);
+
+  const available = manager.squad || [];
+  const assigned = new Set();
+  const layout = manager.formationLayout || [["CF", "CF"], ["CMF", "CMF", "CMF"], ["LB", "CB", "CB", "RB"], ["GK"]];
+  const slots = layout.map(row => row.map(position => {
+    const player = available.find(item => !assigned.has(item.id) && item.position === position);
+    if (player) assigned.add(player.id);
+    return { position, player: player || null };
+  }));
+  slots.flat().forEach(slot => {
+    if (slot.player) return;
+    const phase = positionPhase(slot.position);
+    const player = available.find(item => !assigned.has(item.id) && playerPhase(item) === phase);
+    if (player) {
+      assigned.add(player.id);
+      slot.player = player;
+    }
+  });
+
+  const pitch = document.createElement("div");
+  pitch.className = "pitch";
+  pitch.setAttribute("role", "group");
+  pitch.setAttribute("aria-label", `${manager.name} ${manager.formation || "team"} formation`);
+  slots.forEach(rowSlots => {
+    const row = document.createElement("div");
+    row.className = "pitch-row";
+    row.style.setProperty("--slot-count", rowSlots.length);
+    rowSlots.forEach(slotData => {
+      const slot = document.createElement("div");
+      slot.className = "pitch-slot" + (slotData.player ? " filled" : "");
+      const role = document.createElement("span");
+      role.className = "pitch-role";
+      role.textContent = slotData.position;
+      const name = document.createElement("strong");
+      name.className = "pitch-player-name";
+      name.textContent = slotData.player ? slotData.player.name : "Open";
+      const detail = document.createElement("small");
+      detail.className = "pitch-player-detail";
+      detail.textContent = slotData.player ? `${slotData.player.position} · ${slotData.player.rating} OVR` : "Waiting for player";
+      slot.append(role, name, detail);
+      row.append(slot);
+    });
+    pitch.append(row);
+  });
+  card.append(pitch);
+  return card;
+}
+function renderAuction(state, me) {
+  const a = state.auction; if (!a?.current) return;
+  clearInterval(countdownHandle); let seconds = a.secondsLeft;
+  countdownHandle = setInterval(() => { seconds = Math.max(0, seconds - 1); $("timer").textContent = seconds; }, 1000);
+  const p = a.current;
+  $("playerName").textContent = p.name;
+  $("playstyle").textContent = p.playstyle || "Prime";
+  $("position").textContent = p.position;
+  $("rating").textContent = p.rating;
+  $("phase").textContent = ({GK:"GOALKEEPER PHASE",DEF:"DEFENDER PHASE",MID:"MIDFIELD PHASE",ATT:"ATTACKER PHASE"})[p.phase];
+  $("playerStartBid").textContent = `STARTS AT ${p.startingBid} CR`;
+  $("bidAmount").textContent = a.bid;
+  $("bidder").textContent = a.bidderId ? `${state.managers.find(m=>m.id===a.bidderId)?.name || "Manager"} leads` : "No bids yet";
+  $("timer").textContent = a.secondsLeft;
+  $("playerProgress").style.width = `${Math.min(100, a.number / Math.max(1,a.total) * 100)}%`;
+  $("playerProgress").parentElement.setAttribute("aria-label", `Player ${a.number} of ${a.total}`);
+  const k = ({GK:"gk",DEF:"def",MID:"mid",ATT:"att"})[p.phase];
+  const canBid = me && me.slots?.[k] > 0 && me.budget > a.bid;
+  document.querySelectorAll(".bid").forEach(b => b.disabled = !canBid);
+  const allInAmount = Math.min(50, me?.budget || 0);
+  $("allInButton").textContent = "ALL IN · " + allInAmount + " CR";
+  $("allInButton").disabled = !canBid || allInAmount <= a.bid || a.bidderId === me?.id;
+  $("passButton").disabled = !me || !canBid;
+  $("skipCount").textContent = me ? `${Math.max(0,2-(me.skips?.[p.phase]||0))} free · then 1 CR` : "";
+  $("auctionManagers").replaceChildren();
+  state.managers.forEach(m => {
+    const li = document.createElement("li"); li.className="manager-row";
+    li.innerHTML='<span class="avatar"></span><div><strong></strong><br><small></small></div><span class="money"></span>';
+    li.querySelector(".avatar").textContent=m.name[0].toUpperCase();
+    li.querySelector("strong").textContent=m.name+(m.id===managerId?" · YOU":"");
+    li.querySelector("small").textContent=`${m.formation} · ${m.squad.length}/11`;
+    li.querySelector(".money").textContent=`${m.budget} CR`;
+    $("auctionManagers").append(li);
+  });
+  if (me) {
+    $("squadCount").textContent = `${me.squad.length} / 11`;
+    $("liveTeamSheet").replaceChildren(renderTeamSheet(me));
+    const slots = me.slots;
+    $("slotCount").innerHTML = [["GK",slots.gk],["DEF",slots.def],["MID",slots.mid],["ATT",slots.att]].map(([n,v])=>`<span class="slot-chip">${n} <b>${v}</b> open</span>`).join("");
+  }
+}
+function renderTactics(state, me) {
+  $("tacticGrid").replaceChildren();
+  tactics.forEach(([name,desc]) => {
+    const b=document.createElement("button"); b.type="button"; b.className="tactic-choice"+((me?.tactic===name||chosenTactic===name)?" selected":"");
+    b.innerHTML="<strong></strong><small></small>"; b.querySelector("strong").textContent=name;b.querySelector("small").textContent=desc;
+    b.onclick=()=>{chosenTactic=name;socket.emit("tactic",{tactic:name});}; $("tacticGrid").append(b);
+  });
+  const allReady = state.managers.length > 0 && state.managers.every(m => m.ready && m.tactic);
+  $("readyButton").disabled = !me?.tactic || !!me?.ready;
+  $("readyButton").textContent = me?.ready ? "Team ready ✓" : "Mark my team ready →";
+  $("readyStatus").textContent = me?.ready ? "Your lineup and playstyle are confirmed." : "Mark ready after reviewing your team and the other lineups.";
+  $("simulationStart").hidden = !(allReady && me?.isHost);
+  $("simulationStatus").textContent = allReady ? (me?.isHost ? "Everyone is ready. Start the simulation when you’re set." : "Everyone is ready. Waiting for the host to start the simulation.") : "The simulation stays paused until every manager is ready.";
+  $("tacticManagers").replaceChildren();
+  state.managers.forEach(m=>{const li=document.createElement("li");li.className="manager-row";li.innerHTML='<span class="avatar"></span><div><strong></strong><br><small></small></div><span class="money"></span>';li.querySelector(".avatar").textContent=m.name[0].toUpperCase();li.querySelector("strong").textContent=m.name;li.querySelector("small").textContent=m.tactic||"Choosing playstyle";li.querySelector(".money").textContent=m.ready?"READY":"REVIEWING";$("tacticManagers").append(li);});
+  $("teamReviewGrid").replaceChildren(...state.managers.map(renderTeamSheet));
+}
+function renderSimulation(state, me) {
+  const sim = state.simulation;
+  if (!sim) return;
+  const current = sim.current;
+  $("simulationStage").textContent = current?.stage === "League" ? "LIVE LEAGUE MATCH" : "LIVE KNOCKOUT MATCH";
+  $("simulationFixture").textContent = current ? current.stage + " · " + current.home + " vs " + current.away : "Preparing next fixture…";
+  $("simulationProgress").textContent = "Fixture " + Math.min(sim.completed + 1, sim.total) + " of " + sim.total + " · " + sim.speed + "× speed";
+  $("simulationHome").textContent = current?.home || "—";
+  $("simulationAway").textContent = current?.away || "—";
+  $("simulationHomeScore").textContent = current?.homeGoals ?? 0;
+  $("simulationAwayScore").textContent = current?.awayGoals ?? 0;
+  const eventList = $("simulationEvents");
+  eventList.replaceChildren();
+  if (current?.events?.length) {
+    current.events.forEach(event => {
+      const item = document.createElement("li");
+      item.className = "manager-row";
+      item.textContent = event.minute + "' · " + event.player + " (" + event.manager + ") · " + event.type;
+      eventList.append(item);
+    });
+  } else {
+    const item = document.createElement("li");
+    item.className = "fine";
+    item.textContent = current ? "Kick-off · waiting for the first event…" : "The next match is about to begin.";
+    eventList.append(item);
+  }
+
+  $("simulationTableProgress").textContent = "Updated after " + sim.standings.reduce((sum, row) => sum + row.played, 0) / 2 + " league matches";
+  const table = document.createElement("table");
+  const head = table.createTHead().insertRow();
+  ["#", "Manager", "P", "W", "D", "L", "GF", "GA", "Pts"].forEach(label => {
+    const cell = document.createElement("th"); cell.textContent = label; head.append(cell);
+  });
+  const body = table.createTBody();
+  sim.standings.forEach((row, index) => {
+    const tr = body.insertRow();
+    [index + 1, row.name, row.played, row.won, row.drawn, row.lost, row.gf, row.ga, row.points].forEach(value => {
+      const cell = tr.insertCell(); cell.textContent = value;
+    });
+    if (row.id === managerId) tr.className = "your-team";
+  });
+  $("liveStandings").replaceChildren(table);
+
+  $("simulationRecent").replaceChildren();
+  (sim.recent || []).forEach(match => {
+    const card = document.createElement("div"); card.className = "match";
+    const score = document.createElement("strong");
+    score.textContent = match.home + " " + match.homeGoals + " – " + match.awayGoals + " " + match.away;
+    const details = document.createElement("small");
+    details.textContent = match.stage + " · " + (match.events.map(event => event.minute + "' " + event.player + " (" + event.type + ")").join(" · ") || "No recorded events");
+    card.append(score, details); $("simulationRecent").append(card);
+  });
+  const speedControls = $("simulationSpeedControls");
+  speedControls.hidden = !me?.isHost;
+  speedControls.querySelectorAll("[data-sim-speed]").forEach(button => {
+    const selected = Number(button.dataset.simSpeed) === sim.speed;
+    button.disabled = selected;
+    button.setAttribute("aria-pressed", String(selected));
+  });
+}
+function renderResults(r) {
+  $("champion").textContent = r.champion ? `${r.champion} are champions.` : "Tournament complete";
+  $("runnerUp").textContent = r.runnerUp ? `Runner-up: ${r.runnerUp}` : "";
+  $("standings").innerHTML='<div class="table-row head"><span>MANAGER</span><span>P</span><span>W</span><span>D</span><span>PTS</span></div>';
+  r.standings.forEach((m,i)=>{const row=document.createElement("div");row.className="table-row";row.innerHTML="<strong></strong><span></span><span></span><span></span><b></b>";row.children[0].textContent=`${i+1}. ${m.name}`;row.children[1].textContent=m.played;row.children[2].textContent=m.won;row.children[3].textContent=m.drawn;row.children[4].textContent=m.points;$("standings").append(row);});
+  $("totals").innerHTML=[["goals","Goals"],["assists","Assists"],["yellowCards","Yellow cards"],["redCards","Red cards"]].map(([k,n])=>`<div class="total"><strong>${r.totals[k]}</strong><span>${n}</span></div>`).join("");
+  $("matches").replaceChildren();
+  [...r.league.map(m=>({...m,stage:"League"})),...r.knockouts].forEach(m=>{const div=document.createElement("div");div.className="match";div.innerHTML="<strong></strong><small></small>";div.firstChild.textContent=`${m.home} ${m.homeGoals} – ${m.awayGoals} ${m.away}`;div.lastChild.textContent=`${m.stage} · ${m.events.map(e=>e.minute+"' "+e.player+" ("+e.type+")").join(" · ") || "No recorded events"}`;$("matches").append(div);});
+}
+function submitRoom(event, type) {
+  event.preventDefault(); const form=event.currentTarget; const values=Object.fromEntries(new FormData(form));
+  myName=values.name.trim();
+  socket.emit(type,{name:myName,code:values.code,mode:values.mode},response=>{
+    if(response?.error){$("entryNotice").textContent=response.error;return;}
+    roomCode=response.code;managerId=response.managerId;
+    saved = {code:roomCode,managerId}; sessionStorage.setItem("efoot-session",JSON.stringify(saved));
+    $("entry").hidden=true;$("room").hidden=false;
+    history.replaceState(null,"",`?room=${roomCode}`);
+  });
+}
+$("createForm").addEventListener("submit",e=>submitRoom(e,"create"));
+$("joinForm").addEventListener("submit",e=>submitRoom(e,"join"));
+$("formationStart").addEventListener("click",()=>socket.emit("start-formations"));
+$("managerList").addEventListener("click", event => {
+  const button = event.target.closest("[data-kick-manager]"); if (!button) return;
+  if (confirm("Remove this manager from the room?")) socket.emit("kick-manager", { managerId: button.dataset.kickManager });
+});
+$("leaveRoomButton").addEventListener("click", () => {
+  if (confirm("Close this room and return everyone to the home screen?")) socket.emit("leave-room");
+});
+$("auctionStart").addEventListener("click",()=>socket.emit("start-auction"));
+document.querySelectorAll("[data-increment]").forEach(b=>b.addEventListener("click",()=>socket.emit("bid",{increment:Number(b.dataset.increment)})));
+$("passButton").addEventListener("click",()=>socket.emit("pass"));
+$("allInButton").addEventListener("click",()=>socket.emit("all-in"));
+$("readyButton").addEventListener("click",()=>socket.emit("ready"));
+$("simulationStart").addEventListener("click",()=>socket.emit("start-simulation"));
+document.querySelectorAll("[data-sim-speed]").forEach(button=>button.addEventListener("click",()=>socket.emit("simulation-speed",{speed:Number(button.dataset.simSpeed)})));
+$("copyInvite").addEventListener("click",async()=>{const url=`${location.origin}/?room=${roomCode}`;try{await navigator.clipboard.writeText(url);$("copyInvite").textContent="Copied";}catch{$("copyInvite").textContent=url;}});
+
