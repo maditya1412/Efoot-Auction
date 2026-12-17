@@ -1,0 +1,2207 @@
+{
+  "mode": "Prime",
+  "goalkeepers": [
+    {
+      "name": "Gianluigi Buffon",
+      "type": "Prime",
+      "position": "GK",
+      "rating": 103,
+      "playstyle": "Defensive Goalkeeper",
+      "startingBid": 2,
+      "country": "Italy",
+      "alternatePosition": null
+    },
+    {
+      "name": "Iker Casillas",
+      "type": "Prime",
+      "position": "GK",
+      "rating": 102,
+      "playstyle": "Offensive Goalkeeper",
+      "startingBid": 2,
+      "country": "Spain",
+      "alternatePosition": null
+    },
+    {
+      "name": "Manuel Neuer",
+      "type": "Prime",
+      "position": "GK",
+      "rating": 103,
+      "playstyle": "Offensive Goalkeeper",
+      "startingBid": 2,
+      "country": "Germany",
+      "alternatePosition": null
+    },
+    {
+      "name": "Thibaut Courtois",
+      "type": "Prime",
+      "position": "GK",
+      "rating": 101,
+      "playstyle": "Defensive Goalkeeper",
+      "startingBid": 2,
+      "country": "Belgium",
+      "alternatePosition": null
+    },
+    {
+      "name": "Gianluigi Donnarumma",
+      "type": "Prime",
+      "position": "GK",
+      "rating": 99,
+      "playstyle": "Defensive Goalkeeper",
+      "startingBid": 1,
+      "country": "Italy",
+      "alternatePosition": null
+    },
+    {
+      "name": "Petr Čech",
+      "type": "Prime",
+      "position": "GK",
+      "rating": 102,
+      "playstyle": "Defensive Goalkeeper",
+      "startingBid": 2,
+      "country": "Czechia",
+      "alternatePosition": null
+    },
+    {
+      "name": "Edwin van der Sar",
+      "type": "Prime",
+      "position": "GK",
+      "rating": 101,
+      "playstyle": "Offensive Goalkeeper",
+      "startingBid": 2,
+      "country": "Netherlands",
+      "alternatePosition": null
+    },
+    {
+      "name": "Peter Schmeichel",
+      "type": "Prime",
+      "position": "GK",
+      "rating": 101,
+      "playstyle": "Defensive Goalkeeper",
+      "startingBid": 2,
+      "country": "Denmark",
+      "alternatePosition": null
+    },
+    {
+      "name": "Oliver Kahn",
+      "type": "Prime",
+      "position": "GK",
+      "rating": 101,
+      "playstyle": "Offensive Goalkeeper",
+      "startingBid": 2,
+      "country": "Germany",
+      "alternatePosition": null
+    },
+    {
+      "name": "Lev Yashin",
+      "type": "Prime",
+      "position": "GK",
+      "rating": 104,
+      "playstyle": "Defensive Goalkeeper",
+      "startingBid": 2,
+      "country": "Soviet Union",
+      "alternatePosition": null
+    },
+    {
+      "name": "Gordon Banks",
+      "type": "Prime",
+      "position": "GK",
+      "rating": 99,
+      "playstyle": "Defensive Goalkeeper",
+      "startingBid": 1,
+      "country": "England",
+      "alternatePosition": null
+    },
+    {
+      "name": "Dino Zoff",
+      "type": "Prime",
+      "position": "GK",
+      "rating": 100,
+      "playstyle": "Defensive Goalkeeper",
+      "startingBid": 1,
+      "country": "Italy",
+      "alternatePosition": null
+    },
+    {
+      "name": "Alisson Becker",
+      "type": "Prime",
+      "position": "GK",
+      "rating": 99,
+      "playstyle": "Offensive Goalkeeper",
+      "startingBid": 1,
+      "country": "Brazil",
+      "alternatePosition": null
+    },
+    {
+      "name": "Ederson",
+      "type": "Prime",
+      "position": "GK",
+      "rating": 98,
+      "playstyle": "Offensive Goalkeeper",
+      "startingBid": 1,
+      "country": "Brazil",
+      "alternatePosition": null
+    },
+    {
+      "name": "Jan Oblak",
+      "type": "Prime",
+      "position": "GK",
+      "rating": 99,
+      "playstyle": "Defensive Goalkeeper",
+      "startingBid": 1,
+      "country": "Slovenia",
+      "alternatePosition": null
+    },
+    {
+      "name": "David Seaman",
+      "type": "Prime",
+      "position": "GK",
+      "rating": 97,
+      "playstyle": "Defensive Goalkeeper",
+      "startingBid": 1,
+      "country": "England",
+      "alternatePosition": null
+    }
+  ],
+  "defenders": {
+    "centreBacks": [
+      {
+        "name": "Paolo Maldini",
+        "type": "Prime",
+        "position": "CB",
+        "rating": 104,
+        "playstyle": "Build Up",
+        "startingBid": 2,
+        "country": "Italy",
+        "alternatePosition": "LB"
+      },
+      {
+        "name": "Alessandro Nesta",
+        "type": "Prime",
+        "position": "CB",
+        "rating": 102,
+        "playstyle": "Build Up",
+        "startingBid": 2,
+        "country": "Italy",
+        "alternatePosition": null
+      },
+      {
+        "name": "Fabio Cannavaro",
+        "type": "Prime",
+        "position": "CB",
+        "rating": 102,
+        "playstyle": "Destroyer",
+        "startingBid": 2,
+        "country": "Italy",
+        "alternatePosition": null
+      },
+      {
+        "name": "Virgil van Dijk",
+        "type": "Prime",
+        "position": "CB",
+        "rating": 103,
+        "playstyle": "Build Up",
+        "startingBid": 2,
+        "country": "Netherlands",
+        "alternatePosition": null
+      },
+      {
+        "name": "Marquinhos",
+        "type": "Prime",
+        "position": "CB",
+        "rating": 99,
+        "playstyle": "Build Up",
+        "startingBid": 1,
+        "country": "Brazil",
+        "alternatePosition": "DMF"
+      },
+      {
+        "name": "Lilian Thuram",
+        "type": "Prime",
+        "position": "CB",
+        "rating": 100,
+        "playstyle": "Destroyer",
+        "startingBid": 1,
+        "country": "France",
+        "alternatePosition": "RB"
+      },
+      {
+        "name": "Marcel Desailly",
+        "type": "Prime",
+        "position": "CB",
+        "rating": 101,
+        "playstyle": "Destroyer",
+        "startingBid": 2,
+        "country": "France",
+        "alternatePosition": "DMF"
+      },
+      {
+        "name": "Franco Baresi",
+        "type": "Prime",
+        "position": "CB",
+        "rating": 102,
+        "playstyle": "Build Up",
+        "startingBid": 2,
+        "country": "Italy",
+        "alternatePosition": null
+      },
+      {
+        "name": "Franz Beckenbauer",
+        "type": "Prime",
+        "position": "CB",
+        "rating": 104,
+        "playstyle": "Build Up",
+        "startingBid": 2,
+        "country": "Germany",
+        "alternatePosition": "DMF"
+      },
+      {
+        "name": "Sergio Ramos",
+        "type": "Prime",
+        "position": "CB",
+        "rating": 101,
+        "playstyle": "Destroyer",
+        "startingBid": 2,
+        "country": "Spain",
+        "alternatePosition": "RB"
+      },
+      {
+        "name": "Rio Ferdinand",
+        "type": "Prime",
+        "position": "CB",
+        "rating": 101,
+        "playstyle": "Build Up",
+        "startingBid": 2,
+        "country": "England",
+        "alternatePosition": null
+      },
+      {
+        "name": "Nemanja Vidić",
+        "type": "Prime",
+        "position": "CB",
+        "rating": 101,
+        "playstyle": "Destroyer",
+        "startingBid": 2,
+        "country": "Serbia",
+        "alternatePosition": null
+      },
+      {
+        "name": "John Terry",
+        "type": "Prime",
+        "position": "CB",
+        "rating": 101,
+        "playstyle": "Build Up",
+        "startingBid": 2,
+        "country": "England",
+        "alternatePosition": null
+      },
+      {
+        "name": "Vincent Kompany",
+        "type": "Prime",
+        "position": "CB",
+        "rating": 100,
+        "playstyle": "Build Up",
+        "startingBid": 1,
+        "country": "Belgium",
+        "alternatePosition": null
+      },
+      {
+        "name": "Giorgio Chiellini",
+        "type": "Prime",
+        "position": "CB",
+        "rating": 99,
+        "playstyle": "Destroyer",
+        "startingBid": 1,
+        "country": "Italy",
+        "alternatePosition": "LB"
+      },
+      {
+        "name": "Leonardo Bonucci",
+        "type": "Prime",
+        "position": "CB",
+        "rating": 98,
+        "playstyle": "Build Up",
+        "startingBid": 1,
+        "country": "Italy",
+        "alternatePosition": null
+      },
+      {
+        "name": "Raphaël Varane",
+        "type": "Prime",
+        "position": "CB",
+        "rating": 100,
+        "playstyle": "Build Up",
+        "startingBid": 1,
+        "country": "France",
+        "alternatePosition": null
+      },
+      {
+        "name": "Thiago Silva",
+        "type": "Prime",
+        "position": "CB",
+        "rating": 100,
+        "playstyle": "Build Up",
+        "startingBid": 1,
+        "country": "Brazil",
+        "alternatePosition": null
+      },
+      {
+        "name": "Jaap Stam",
+        "type": "Prime",
+        "position": "CB",
+        "rating": 100,
+        "playstyle": "Destroyer",
+        "startingBid": 1,
+        "country": "Netherlands",
+        "alternatePosition": null
+      },
+      {
+        "name": "Carles Puyol",
+        "type": "Prime",
+        "position": "CB",
+        "rating": 101,
+        "playstyle": "Destroyer",
+        "startingBid": 2,
+        "country": "Spain",
+        "alternatePosition": "RB"
+      },
+      {
+        "name": "Fernando Hierro",
+        "type": "Prime",
+        "position": "CB",
+        "rating": 99,
+        "playstyle": "Build Up",
+        "startingBid": 1,
+        "country": "Spain",
+        "alternatePosition": "DMF"
+      },
+      {
+        "name": "Ronald Koeman",
+        "type": "Prime",
+        "position": "CB",
+        "rating": 100,
+        "playstyle": "Build Up",
+        "startingBid": 1,
+        "country": "Netherlands",
+        "alternatePosition": "DMF"
+      },
+      {
+        "name": "Laurent Blanc",
+        "type": "Prime",
+        "position": "CB",
+        "rating": 99,
+        "playstyle": "Build Up",
+        "startingBid": 1,
+        "country": "France",
+        "alternatePosition": "DMF"
+      },
+      {
+        "name": "Ricardo Carvalho",
+        "type": "Prime",
+        "position": "CB",
+        "rating": 98,
+        "playstyle": "Build Up",
+        "startingBid": 1,
+        "country": "Portugal",
+        "alternatePosition": null
+      },
+      {
+        "name": "Lúcio",
+        "type": "Prime",
+        "position": "CB",
+        "rating": 99,
+        "playstyle": "Destroyer",
+        "startingBid": 1,
+        "country": "Brazil",
+        "alternatePosition": "DMF"
+      },
+      {
+        "name": "Sol Campbell",
+        "type": "Prime",
+        "position": "CB",
+        "rating": 99,
+        "playstyle": "Build Up",
+        "startingBid": 1,
+        "country": "England",
+        "alternatePosition": null
+      },
+      {
+        "name": "Diego Godín",
+        "type": "Prime",
+        "position": "CB",
+        "rating": 98,
+        "playstyle": "Build Up",
+        "startingBid": 1,
+        "country": "Uruguay",
+        "alternatePosition": null
+      },
+      {
+        "name": "Bobby Moore",
+        "type": "Prime",
+        "position": "CB",
+        "rating": 101,
+        "playstyle": "Build Up",
+        "startingBid": 2,
+        "country": "England",
+        "alternatePosition": "DMF"
+      },
+      {
+        "name": "Rúben Dias",
+        "type": "Prime",
+        "position": "CB",
+        "rating": 99,
+        "playstyle": "Build Up",
+        "startingBid": 1,
+        "country": "Portugal",
+        "alternatePosition": null
+      },
+      {
+        "name": "Gerard Piqué",
+        "type": "Prime",
+        "position": "CB",
+        "rating": 99,
+        "playstyle": "Build Up",
+        "startingBid": 1,
+        "country": "Spain",
+        "alternatePosition": "DMF"
+      }
+    ],
+    "wingbacks": [
+      {
+        "name": "Roberto Carlos",
+        "type": "Prime",
+        "position": "LB",
+        "rating": 103,
+        "playstyle": "Offensive Full-back",
+        "startingBid": 2,
+        "country": "Brazil",
+        "alternatePosition": "LM"
+      },
+      {
+        "name": "Cafu",
+        "type": "Prime",
+        "position": "RB",
+        "rating": 101,
+        "playstyle": "Offensive Full-back",
+        "startingBid": 2,
+        "country": "Brazil",
+        "alternatePosition": "RM"
+      },
+      {
+        "name": "Dani Alves",
+        "type": "Prime",
+        "position": "RB",
+        "rating": 101,
+        "playstyle": "Offensive Full-back",
+        "startingBid": 2,
+        "country": "Brazil",
+        "alternatePosition": "RM"
+      },
+      {
+        "name": "Philipp Lahm",
+        "type": "Prime",
+        "position": "LB",
+        "rating": 101,
+        "playstyle": "Defensive Full-back",
+        "startingBid": 2,
+        "country": "Germany",
+        "alternatePosition": "CMF"
+      },
+      {
+        "name": "Javier Zanetti",
+        "type": "Prime",
+        "position": "RB",
+        "rating": 100,
+        "playstyle": "Box-to-Box",
+        "startingBid": 1,
+        "country": "Argentina",
+        "alternatePosition": "CMF"
+      },
+      {
+        "name": "Marcelo",
+        "type": "Prime",
+        "position": "LB",
+        "rating": 100,
+        "playstyle": "Offensive Full-back",
+        "startingBid": 1,
+        "country": "Brazil",
+        "alternatePosition": "LM"
+      },
+      {
+        "name": "Ashley Cole",
+        "type": "Prime",
+        "position": "LB",
+        "rating": 99,
+        "playstyle": "Defensive Full-back",
+        "startingBid": 1,
+        "country": "England",
+        "alternatePosition": "LM"
+      },
+      {
+        "name": "Bixente Lizarazu",
+        "type": "Prime",
+        "position": "LB",
+        "rating": 97,
+        "playstyle": "Offensive Full-back",
+        "startingBid": 1,
+        "country": "France",
+        "alternatePosition": "LM"
+      },
+      {
+        "name": "Jordi Alba",
+        "type": "Prime",
+        "position": "LB",
+        "rating": 98,
+        "playstyle": "Offensive Full-back",
+        "startingBid": 1,
+        "country": "Spain",
+        "alternatePosition": "LM"
+      },
+      {
+        "name": "Theo Hernández",
+        "type": "Prime",
+        "position": "LB",
+        "rating": 99,
+        "playstyle": "Offensive Full-back",
+        "startingBid": 1,
+        "country": "France",
+        "alternatePosition": "CB"
+      },
+      {
+        "name": "Achraf Hakimi",
+        "type": "Prime",
+        "position": "RB",
+        "rating": 100,
+        "playstyle": "Offensive Full-back",
+        "startingBid": 1,
+        "country": "Morocco",
+        "alternatePosition": "RM"
+      },
+      {
+        "name": "Trent Alexander-Arnold",
+        "type": "Prime",
+        "position": "RB",
+        "rating": 99,
+        "playstyle": "Cross Specialist",
+        "startingBid": 1,
+        "country": "England",
+        "alternatePosition": "CMF"
+      },
+      {
+        "name": "Maicon",
+        "type": "Prime",
+        "position": "RB",
+        "rating": 99,
+        "playstyle": "Offensive Full-back",
+        "startingBid": 1,
+        "country": "Brazil",
+        "alternatePosition": "RM"
+      },
+      {
+        "name": "Kyle Walker",
+        "type": "Prime",
+        "position": "RB",
+        "rating": 98,
+        "playstyle": "Defensive Full-back",
+        "startingBid": 1,
+        "country": "England",
+        "alternatePosition": "RM"
+      },
+      {
+        "name": "Dani Carvajal",
+        "type": "Prime",
+        "position": "RB",
+        "rating": 97,
+        "playstyle": "Defensive Full-back",
+        "startingBid": 1,
+        "country": "Spain",
+        "alternatePosition": "RM"
+      },
+      {
+        "name": "Alphonso Davies",
+        "type": "Prime",
+        "position": "LB",
+        "rating": 99,
+        "playstyle": "Offensive Full-back",
+        "startingBid": 1,
+        "country": "Canada",
+        "alternatePosition": "LM"
+      },
+      {
+        "name": "Antonio Valencia",
+        "type": "Prime",
+        "position": "RB",
+        "rating": 96,
+        "playstyle": "Offensive Full-back",
+        "startingBid": 1,
+        "country": "Ecuador",
+        "alternatePosition": "RM"
+      },
+      {
+        "name": "Leighton Baines",
+        "type": "Prime",
+        "position": "LB",
+        "rating": 96,
+        "playstyle": "Cross Specialist",
+        "startingBid": 1,
+        "country": "England",
+        "alternatePosition": "LM"
+      },
+      {
+        "name": "Éric Abidal",
+        "type": "Prime",
+        "position": "LB",
+        "rating": 97,
+        "playstyle": "Defensive Full-back",
+        "startingBid": 1,
+        "country": "France",
+        "alternatePosition": "LM"
+      },
+      {
+        "name": "Reece James",
+        "type": "Prime",
+        "position": "RB",
+        "rating": 97,
+        "playstyle": "Defensive Full-back",
+        "startingBid": 1,
+        "country": "England",
+        "alternatePosition": "RM"
+      },
+      {
+        "name": "Patrice Evra",
+        "type": "Prime",
+        "position": "LB",
+        "alternatePosition": "LM",
+        "rating": 99,
+        "playstyle": "Offensive Full-back",
+        "startingBid": 1,
+        "country": "France"
+      },
+      {
+        "name": "Andreas Brehme",
+        "type": "Prime",
+        "position": "LB",
+        "alternatePosition": "LM",
+        "rating": 100,
+        "playstyle": "Offensive Full-back",
+        "startingBid": 1,
+        "country": "Germany"
+      },
+      {
+        "name": "Giacinto Facchetti",
+        "type": "Prime",
+        "position": "LB",
+        "alternatePosition": "CB",
+        "rating": 101,
+        "playstyle": "Offensive Full-back",
+        "startingBid": 2,
+        "country": "Italy"
+      },
+      {
+        "name": "Antonio Cabrini",
+        "type": "Prime",
+        "position": "LB",
+        "alternatePosition": "CB",
+        "rating": 99,
+        "playstyle": "Offensive Full-back",
+        "startingBid": 1,
+        "country": "Italy"
+      },
+      {
+        "name": "Maxwell",
+        "type": "Prime",
+        "position": "LB",
+        "alternatePosition": "LM",
+        "rating": 98,
+        "playstyle": "Offensive Full-back",
+        "startingBid": 1,
+        "country": "Brazil"
+      },
+      {
+        "name": "Ruud Krol",
+        "type": "Prime",
+        "position": "LB",
+        "alternatePosition": "CB",
+        "rating": 100,
+        "playstyle": "Defensive Full-back",
+        "startingBid": 1,
+        "country": "Netherlands"
+      },
+      {
+        "name": "Gary Neville",
+        "type": "Prime",
+        "position": "RB",
+        "alternatePosition": "RM",
+        "rating": 98,
+        "playstyle": "Defensive Full-back",
+        "startingBid": 1,
+        "country": "England"
+      },
+      {
+        "name": "Carlos Alberto",
+        "type": "Prime",
+        "position": "RB",
+        "alternatePosition": "CB",
+        "rating": 102,
+        "playstyle": "Offensive Full-back",
+        "startingBid": 2,
+        "country": "Brazil"
+      },
+      {
+        "name": "Djalma Santos",
+        "type": "Prime",
+        "position": "RB",
+        "alternatePosition": "CB",
+        "rating": 100,
+        "playstyle": "Defensive Full-back",
+        "startingBid": 1,
+        "country": "Brazil"
+      },
+      {
+        "name": "Manfred Kaltz",
+        "type": "Prime",
+        "position": "RB",
+        "alternatePosition": "RM",
+        "rating": 98,
+        "playstyle": "Offensive Full-back",
+        "startingBid": 1,
+        "country": "Germany"
+      },
+      {
+        "name": "Berti Vogts",
+        "type": "Prime",
+        "position": "RB",
+        "alternatePosition": "CB",
+        "rating": 99,
+        "playstyle": "Defensive Full-back",
+        "startingBid": 1,
+        "country": "Germany"
+      },
+      {
+        "name": "Iván Córdoba",
+        "type": "Prime",
+        "position": "RB",
+        "alternatePosition": "CB",
+        "rating": 98,
+        "playstyle": "Defensive Full-back",
+        "startingBid": 1,
+        "country": "Colombia"
+      }
+    ]
+  },
+  "midfielders": {
+    "cmf": [
+      {
+        "name": "Luka Modrić",
+        "type": "Prime",
+        "position": "CMF",
+        "rating": 103,
+        "playstyle": "Orchestrator",
+        "startingBid": 2,
+        "country": "Croatia",
+        "alternatePosition": "AMF"
+      },
+      {
+        "name": "Xavi",
+        "type": "Prime",
+        "position": "CMF",
+        "rating": 102,
+        "playstyle": "Orchestrator",
+        "startingBid": 2,
+        "country": "Spain",
+        "alternatePosition": "AMF"
+      },
+      {
+        "name": "Andrés Iniesta",
+        "type": "Prime",
+        "position": "CMF",
+        "rating": 102,
+        "playstyle": "Creative Playmaker",
+        "startingBid": 2,
+        "country": "Spain",
+        "alternatePosition": "AMF"
+      },
+      {
+        "name": "Kevin De Bruyne",
+        "type": "Prime",
+        "position": "CMF",
+        "rating": 103,
+        "playstyle": "Creative Playmaker",
+        "startingBid": 2,
+        "country": "Belgium",
+        "alternatePosition": "AMF"
+      },
+      {
+        "name": "Federico Valverde",
+        "type": "Prime",
+        "position": "CMF",
+        "rating": 100,
+        "playstyle": "Box-to-Box",
+        "startingBid": 1,
+        "country": "Uruguay",
+        "alternatePosition": "DMF"
+      },
+      {
+        "name": "Paul Scholes",
+        "type": "Prime",
+        "position": "CMF",
+        "rating": 101,
+        "playstyle": "Orchestrator",
+        "startingBid": 2,
+        "country": "England",
+        "alternatePosition": "AMF"
+      },
+      {
+        "name": "Andrea Pirlo",
+        "type": "Prime",
+        "position": "CMF",
+        "rating": 102,
+        "playstyle": "Orchestrator",
+        "startingBid": 2,
+        "country": "Italy",
+        "alternatePosition": "DMF"
+      },
+      {
+        "name": "Steven Gerrard",
+        "type": "Prime",
+        "position": "CMF",
+        "rating": 101,
+        "playstyle": "Box-to-Box",
+        "startingBid": 2,
+        "country": "England",
+        "alternatePosition": "DMF"
+      },
+      {
+        "name": "Frank Lampard",
+        "type": "Prime",
+        "position": "CMF",
+        "rating": 101,
+        "playstyle": "Hole Player",
+        "startingBid": 2,
+        "country": "England",
+        "alternatePosition": "AMF"
+      },
+      {
+        "name": "Clarence Seedorf",
+        "type": "Prime",
+        "position": "CMF",
+        "rating": 100,
+        "playstyle": "Box-to-Box",
+        "startingBid": 1,
+        "country": "Netherlands",
+        "alternatePosition": "DMF"
+      },
+      {
+        "name": "Michael Ballack",
+        "type": "Prime",
+        "position": "CMF",
+        "rating": 101,
+        "playstyle": "Box-to-Box",
+        "startingBid": 2,
+        "country": "Germany",
+        "alternatePosition": "DMF"
+      },
+      {
+        "name": "Toni Kroos",
+        "type": "Prime",
+        "position": "CMF",
+        "rating": 101,
+        "playstyle": "Orchestrator",
+        "startingBid": 2,
+        "country": "Germany",
+        "alternatePosition": "DMF"
+      },
+      {
+        "name": "David Beckham",
+        "type": "Prime",
+        "position": "CMF",
+        "rating": 100,
+        "playstyle": "Orchestrator",
+        "startingBid": 1,
+        "country": "England",
+        "alternatePosition": "RM"
+      },
+      {
+        "name": "Jude Bellingham",
+        "type": "Prime",
+        "position": "CMF",
+        "rating": 101,
+        "playstyle": "Box-to-Box",
+        "startingBid": 2,
+        "country": "England",
+        "alternatePosition": "AMF"
+      },
+      {
+        "name": "Pedri",
+        "type": "Prime",
+        "position": "CMF",
+        "rating": 99,
+        "playstyle": "Creative Playmaker",
+        "startingBid": 1,
+        "country": "Spain",
+        "alternatePosition": "AMF"
+      },
+      {
+        "name": "Cesc Fàbregas",
+        "type": "Prime",
+        "position": "CMF",
+        "rating": 99,
+        "playstyle": "Orchestrator",
+        "startingBid": 1,
+        "country": "Spain",
+        "alternatePosition": "AMF"
+      },
+      {
+        "name": "Yaya Touré",
+        "type": "Prime",
+        "position": "CMF",
+        "rating": 101,
+        "playstyle": "Box-to-Box",
+        "startingBid": 2,
+        "country": "Côte d’Ivoire",
+        "alternatePosition": "DMF"
+      },
+      {
+        "name": "Bernardo Silva",
+        "type": "Prime",
+        "position": "CMF",
+        "rating": 100,
+        "playstyle": "Creative Playmaker",
+        "startingBid": 1,
+        "country": "Portugal",
+        "alternatePosition": "AMF"
+      },
+      {
+        "name": "Michael Essien",
+        "type": "Prime",
+        "position": "CMF",
+        "rating": 99,
+        "playstyle": "Box-to-Box",
+        "startingBid": 1,
+        "country": "Ghana",
+        "alternatePosition": "DMF"
+      },
+      {
+        "name": "Paul Pogba",
+        "type": "Prime",
+        "position": "CMF",
+        "rating": 99,
+        "playstyle": "Box-to-Box",
+        "startingBid": 1,
+        "country": "France",
+        "alternatePosition": "DMF"
+      },
+      {
+        "name": "Bastian Schweinsteiger",
+        "type": "Prime",
+        "position": "CMF",
+        "alternatePosition": "DMF",
+        "rating": 100,
+        "playstyle": "Box-to-Box",
+        "startingBid": 1,
+        "country": "Germany"
+      },
+      {
+        "name": "Michael Laudrup",
+        "type": "Prime",
+        "position": "CMF",
+        "alternatePosition": "AMF",
+        "rating": 101,
+        "playstyle": "Orchestrator",
+        "startingBid": 2,
+        "country": "Denmark"
+      },
+      {
+        "name": "Gerson",
+        "type": "Prime",
+        "position": "CMF",
+        "alternatePosition": "AMF",
+        "rating": 99,
+        "playstyle": "Box-to-Box",
+        "startingBid": 1,
+        "country": "Brazil"
+      },
+      {
+        "name": "Bryan Robson",
+        "type": "Prime",
+        "position": "CMF",
+        "alternatePosition": "RM",
+        "rating": 100,
+        "playstyle": "Box-to-Box",
+        "startingBid": 1,
+        "country": "England"
+      },
+      {
+        "name": "Jean Tigana",
+        "type": "Prime",
+        "position": "CMF",
+        "alternatePosition": "DMF",
+        "rating": 98,
+        "playstyle": "Box-to-Box",
+        "startingBid": 1,
+        "country": "France"
+      }
+    ],
+    "amf": [
+      {
+        "name": "Diego Maradona",
+        "type": "Prime",
+        "position": "AMF",
+        "rating": 104,
+        "playstyle": "Classic No. 10",
+        "startingBid": 2,
+        "country": "Argentina",
+        "alternatePosition": "SS"
+      },
+      {
+        "name": "Zinédine Zidane",
+        "type": "Prime",
+        "position": "AMF",
+        "rating": 104,
+        "playstyle": "Classic No. 10",
+        "startingBid": 2,
+        "country": "France",
+        "alternatePosition": "CMF"
+      },
+      {
+        "name": "Kaká",
+        "type": "Prime",
+        "position": "AMF",
+        "rating": 102,
+        "playstyle": "Hole Player",
+        "startingBid": 2,
+        "country": "Brazil",
+        "alternatePosition": "CMF"
+      },
+      {
+        "name": "Zico",
+        "type": "Prime",
+        "position": "AMF",
+        "rating": 102,
+        "playstyle": "Creative Playmaker",
+        "startingBid": 2,
+        "country": "Brazil",
+        "alternatePosition": "CMF"
+      },
+      {
+        "name": "Michel Platini",
+        "type": "Prime",
+        "position": "AMF",
+        "rating": 102,
+        "playstyle": "Creative Playmaker",
+        "startingBid": 2,
+        "country": "France",
+        "alternatePosition": "CMF"
+      },
+      {
+        "name": "Dennis Bergkamp",
+        "type": "Prime",
+        "position": "AMF",
+        "rating": 101,
+        "playstyle": "Classic No. 10",
+        "startingBid": 2,
+        "country": "Netherlands",
+        "alternatePosition": "SS"
+      },
+      {
+        "name": "Francesco Totti",
+        "type": "Prime",
+        "position": "AMF",
+        "rating": 101,
+        "playstyle": "Hole Player",
+        "startingBid": 2,
+        "country": "Italy",
+        "alternatePosition": "SS"
+      },
+      {
+        "name": "Johan Cruyff",
+        "type": "Prime",
+        "position": "AMF",
+        "rating": 104,
+        "playstyle": "Hole Player",
+        "startingBid": 2,
+        "country": "Netherlands",
+        "alternatePosition": "CF"
+      },
+      {
+        "name": "Bruno Fernandes",
+        "type": "Prime",
+        "position": "AMF",
+        "rating": 100,
+        "playstyle": "Creative Playmaker",
+        "startingBid": 1,
+        "country": "Portugal",
+        "alternatePosition": "CMF"
+      },
+      {
+        "name": "Mesut Özil",
+        "type": "Prime",
+        "position": "AMF",
+        "rating": 99,
+        "playstyle": "Creative Playmaker",
+        "startingBid": 1,
+        "country": "Germany",
+        "alternatePosition": "CMF"
+      },
+      {
+        "name": "David Silva",
+        "type": "Prime",
+        "position": "AMF",
+        "rating": 100,
+        "playstyle": "Creative Playmaker",
+        "startingBid": 1,
+        "country": "Spain",
+        "alternatePosition": "CMF"
+      },
+      {
+        "name": "Juan Román Riquelme",
+        "type": "Prime",
+        "position": "AMF",
+        "rating": 100,
+        "playstyle": "Classic No. 10",
+        "startingBid": 1,
+        "country": "Argentina",
+        "alternatePosition": "CMF"
+      },
+      {
+        "name": "Rui Costa",
+        "type": "Prime",
+        "position": "AMF",
+        "rating": 99,
+        "playstyle": "Creative Playmaker",
+        "startingBid": 1,
+        "country": "Portugal",
+        "alternatePosition": "CMF"
+      },
+      {
+        "name": "Gheorghe Hagi",
+        "type": "Prime",
+        "position": "AMF",
+        "rating": 100,
+        "playstyle": "Creative Playmaker",
+        "startingBid": 1,
+        "country": "Romania",
+        "alternatePosition": "CMF"
+      },
+      {
+        "name": "Phil Foden",
+        "type": "Prime",
+        "position": "AMF",
+        "rating": 99,
+        "playstyle": "Hole Player",
+        "startingBid": 1,
+        "country": "England",
+        "alternatePosition": "LW"
+      },
+      {
+        "name": "Martin Ødegaard",
+        "type": "Prime",
+        "position": "AMF",
+        "rating": 99,
+        "playstyle": "Creative Playmaker",
+        "startingBid": 1,
+        "country": "Norway",
+        "alternatePosition": "CMF"
+      },
+      {
+        "name": "Cole Palmer",
+        "type": "Prime",
+        "position": "AMF",
+        "rating": 98,
+        "playstyle": "Creative Playmaker",
+        "startingBid": 1,
+        "country": "England",
+        "alternatePosition": "RW"
+      },
+      {
+        "name": "Ronaldinho",
+        "type": "Prime",
+        "position": "AMF",
+        "rating": 104,
+        "playstyle": "Creative Playmaker",
+        "startingBid": 2,
+        "country": "Brazil",
+        "alternatePosition": "LW"
+      },
+      {
+        "name": "Antoine Griezmann",
+        "type": "Prime",
+        "position": "AMF",
+        "rating": 100,
+        "playstyle": "Hole Player",
+        "startingBid": 1,
+        "country": "France",
+        "alternatePosition": "SS"
+      },
+      {
+        "name": "Ruud Gullit",
+        "type": "Prime",
+        "position": "AMF",
+        "rating": 102,
+        "playstyle": "Hole Player",
+        "startingBid": 2,
+        "country": "Netherlands",
+        "alternatePosition": "CMF"
+      },
+      {
+        "name": "Gianni Rivera",
+        "type": "Prime",
+        "position": "AMF",
+        "alternatePosition": "CMF",
+        "rating": 100,
+        "playstyle": "Creative Playmaker",
+        "startingBid": 1,
+        "country": "Italy"
+      },
+      {
+        "name": "Paul Gascoigne",
+        "type": "Prime",
+        "position": "AMF",
+        "alternatePosition": "CMF",
+        "rating": 100,
+        "playstyle": "Hole Player",
+        "startingBid": 1,
+        "country": "England"
+      },
+      {
+        "name": "Roberto Mancini",
+        "type": "Prime",
+        "position": "AMF",
+        "alternatePosition": "SS",
+        "rating": 98,
+        "playstyle": "Creative Playmaker",
+        "startingBid": 1,
+        "country": "Italy"
+      },
+      {
+        "name": "Rui Barros",
+        "type": "Prime",
+        "position": "AMF",
+        "alternatePosition": "CF",
+        "rating": 97,
+        "playstyle": "Hole Player",
+        "startingBid": 1,
+        "country": "Portugal"
+      },
+      {
+        "name": "Kevin Keegan",
+        "type": "Prime",
+        "position": "AMF",
+        "alternatePosition": "CF",
+        "rating": 99,
+        "playstyle": "Creative Playmaker",
+        "startingBid": 1,
+        "country": "England"
+      }
+    ],
+    "dmf": [
+      {
+        "name": "Patrick Vieira",
+        "type": "Prime",
+        "position": "DMF",
+        "rating": 103,
+        "playstyle": "Destroyer",
+        "startingBid": 2,
+        "country": "France",
+        "alternatePosition": "CMF"
+      },
+      {
+        "name": "Rodri",
+        "type": "Prime",
+        "position": "DMF",
+        "rating": 102,
+        "playstyle": "Anchor Man",
+        "startingBid": 2,
+        "country": "Spain",
+        "alternatePosition": "CMF"
+      },
+      {
+        "name": "N'Golo Kanté",
+        "type": "Prime",
+        "position": "DMF",
+        "rating": 101,
+        "playstyle": "Box-to-Box",
+        "startingBid": 2,
+        "country": "France",
+        "alternatePosition": "CMF"
+      },
+      {
+        "name": "Claude Makélélé",
+        "type": "Prime",
+        "position": "DMF",
+        "rating": 101,
+        "playstyle": "Anchor Man",
+        "startingBid": 2,
+        "country": "France",
+        "alternatePosition": "CMF"
+      },
+      {
+        "name": "Sergio Busquets",
+        "type": "Prime",
+        "position": "DMF",
+        "rating": 100,
+        "playstyle": "Anchor Man",
+        "startingBid": 1,
+        "country": "Spain",
+        "alternatePosition": "CMF"
+      },
+      {
+        "name": "Casemiro",
+        "type": "Prime",
+        "position": "DMF",
+        "rating": 99,
+        "playstyle": "Destroyer",
+        "startingBid": 1,
+        "country": "Brazil",
+        "alternatePosition": "CMF"
+      },
+      {
+        "name": "Frank Rijkaard",
+        "type": "Prime",
+        "position": "DMF",
+        "rating": 102,
+        "playstyle": "Anchor Man",
+        "startingBid": 2,
+        "country": "Netherlands",
+        "alternatePosition": "CMF"
+      },
+      {
+        "name": "Gennaro Gattuso",
+        "type": "Prime",
+        "position": "DMF",
+        "rating": 99,
+        "playstyle": "Destroyer",
+        "startingBid": 1,
+        "country": "Italy",
+        "alternatePosition": "CMF"
+      },
+      {
+        "name": "Edgar Davids",
+        "type": "Prime",
+        "position": "DMF",
+        "rating": 100,
+        "playstyle": "Box-to-Box",
+        "startingBid": 1,
+        "country": "Netherlands",
+        "alternatePosition": "CMF"
+      },
+      {
+        "name": "Javier Mascherano",
+        "type": "Prime",
+        "position": "DMF",
+        "rating": 99,
+        "playstyle": "Destroyer",
+        "startingBid": 1,
+        "country": "Argentina",
+        "alternatePosition": "CB"
+      },
+      {
+        "name": "Didier Deschamps",
+        "type": "Prime",
+        "position": "DMF",
+        "alternatePosition": "CMF",
+        "rating": 99,
+        "playstyle": "Anchor Man",
+        "startingBid": 1,
+        "country": "France"
+      },
+      {
+        "name": "Fernando Redondo",
+        "type": "Prime",
+        "position": "DMF",
+        "alternatePosition": "CMF",
+        "rating": 100,
+        "playstyle": "Orchestrator",
+        "startingBid": 1,
+        "country": "Argentina"
+      },
+      {
+        "name": "Dunga",
+        "type": "Prime",
+        "position": "DMF",
+        "alternatePosition": "CMF",
+        "rating": 99,
+        "playstyle": "Anchor Man",
+        "startingBid": 1,
+        "country": "Brazil"
+      },
+      {
+        "name": "Roy Keane",
+        "type": "Prime",
+        "position": "DMF",
+        "alternatePosition": "CMF",
+        "rating": 101,
+        "playstyle": "Destroyer",
+        "startingBid": 2,
+        "country": "Ireland"
+      },
+      {
+        "name": "Daniele De Rossi",
+        "type": "Prime",
+        "position": "DMF",
+        "alternatePosition": "CB",
+        "rating": 99,
+        "playstyle": "Anchor Man",
+        "startingBid": 1,
+        "country": "Italy"
+      },
+      {
+        "name": "Nobby Stiles",
+        "type": "Prime",
+        "position": "DMF",
+        "alternatePosition": "CMF",
+        "rating": 97,
+        "playstyle": "Destroyer",
+        "startingBid": 1,
+        "country": "England"
+      },
+      {
+        "name": "Gilberto Silva",
+        "type": "Prime",
+        "position": "DMF",
+        "alternatePosition": "CMF",
+        "rating": 99,
+        "playstyle": "Anchor Man",
+        "startingBid": 1,
+        "country": "Brazil"
+      },
+      {
+        "name": "Lothar Matthäus",
+        "type": "Prime",
+        "position": "DMF",
+        "alternatePosition": "CMF",
+        "rating": 102,
+        "playstyle": "Box-to-Box",
+        "startingBid": 2,
+        "country": "Germany"
+      },
+      {
+        "name": "Pep Guardiola",
+        "type": "Prime",
+        "position": "DMF",
+        "alternatePosition": "CMF",
+        "rating": 98,
+        "playstyle": "Orchestrator",
+        "startingBid": 1,
+        "country": "Spain"
+      },
+      {
+        "name": "Mauro Silva",
+        "type": "Prime",
+        "position": "DMF",
+        "alternatePosition": "CMF",
+        "rating": 98,
+        "playstyle": "Anchor Man",
+        "startingBid": 1,
+        "country": "Brazil"
+      }
+    ]
+  },
+  "attackers": {
+    "strikers": [
+      {
+        "name": "Thierry Henry",
+        "type": "Prime",
+        "position": "CF",
+        "rating": 103,
+        "playstyle": "Goal Poacher",
+        "startingBid": 2,
+        "country": "France",
+        "alternatePosition": "SS"
+      },
+      {
+        "name": "Ronaldo Nazário",
+        "type": "Prime",
+        "position": "CF",
+        "rating": 104,
+        "playstyle": "Goal Poacher",
+        "startingBid": 2,
+        "country": "Brazil",
+        "alternatePosition": "SS"
+      },
+      {
+        "name": "Pelé",
+        "type": "Prime",
+        "position": "CF",
+        "rating": 104,
+        "playstyle": "Fox in the Box",
+        "startingBid": 2,
+        "country": "Brazil",
+        "alternatePosition": "SS"
+      },
+      {
+        "name": "Robert Lewandowski",
+        "type": "Prime",
+        "position": "CF",
+        "rating": 102,
+        "playstyle": "Fox in the Box",
+        "startingBid": 2,
+        "country": "Poland",
+        "alternatePosition": "SS"
+      },
+      {
+        "name": "Luis Suárez",
+        "type": "Prime",
+        "position": "CF",
+        "rating": 102,
+        "playstyle": "Goal Poacher",
+        "startingBid": 2,
+        "country": "Uruguay",
+        "alternatePosition": "SS"
+      },
+      {
+        "name": "Andriy Shevchenko",
+        "type": "Prime",
+        "position": "CF",
+        "rating": 101,
+        "playstyle": "Goal Poacher",
+        "startingBid": 2,
+        "country": "Ukraine",
+        "alternatePosition": "SS"
+      },
+      {
+        "name": "Samuel Eto'o",
+        "type": "Prime",
+        "position": "CF",
+        "rating": 102,
+        "playstyle": "Goal Poacher",
+        "startingBid": 2,
+        "country": "Cameroon",
+        "alternatePosition": "SS"
+      },
+      {
+        "name": "Didier Drogba",
+        "type": "Prime",
+        "position": "CF",
+        "rating": 101,
+        "playstyle": "Target Man",
+        "startingBid": 2,
+        "country": "Côte d’Ivoire",
+        "alternatePosition": "SS"
+      },
+      {
+        "name": "Marco van Basten",
+        "type": "Prime",
+        "position": "CF",
+        "rating": 103,
+        "playstyle": "Fox in the Box",
+        "startingBid": 2,
+        "country": "Netherlands",
+        "alternatePosition": "SS"
+      },
+      {
+        "name": "Erling Haaland",
+        "type": "Prime",
+        "position": "CF",
+        "rating": 102,
+        "playstyle": "Goal Poacher",
+        "startingBid": 2,
+        "country": "Norway",
+        "alternatePosition": "SS"
+      },
+      {
+        "name": "Kylian Mbappé",
+        "type": "Prime",
+        "position": "CF",
+        "rating": 103,
+        "playstyle": "Goal Poacher",
+        "startingBid": 2,
+        "country": "France",
+        "alternatePosition": "SS"
+      },
+      {
+        "name": "Harry Kane",
+        "type": "Prime",
+        "position": "CF",
+        "rating": 101,
+        "playstyle": "Deep-Lying Forward",
+        "startingBid": 2,
+        "country": "England",
+        "alternatePosition": "SS"
+      },
+      {
+        "name": "Karim Benzema",
+        "type": "Prime",
+        "position": "CF",
+        "rating": 102,
+        "playstyle": "Deep-Lying Forward",
+        "startingBid": 2,
+        "country": "France",
+        "alternatePosition": "SS"
+      },
+      {
+        "name": "Romário",
+        "type": "Prime",
+        "position": "CF",
+        "rating": 103,
+        "playstyle": "Fox in the Box",
+        "startingBid": 2,
+        "country": "Brazil",
+        "alternatePosition": "SS"
+      },
+      {
+        "name": "Zlatan Ibrahimović",
+        "type": "Prime",
+        "position": "CF",
+        "rating": 102,
+        "playstyle": "Target Man",
+        "startingBid": 2,
+        "country": "Sweden",
+        "alternatePosition": "SS"
+      },
+      {
+        "name": "Ruud van Nistelrooij",
+        "type": "Prime",
+        "position": "CF",
+        "alternatePosition": "SS",
+        "rating": 101,
+        "playstyle": "Fox In The Box",
+        "startingBid": 2,
+        "country": "Netherlands"
+      },
+      {
+        "name": "Gabriel Batistuta",
+        "type": "Prime",
+        "position": "CF",
+        "alternatePosition": "SS",
+        "rating": 102,
+        "playstyle": "Goal Poacher",
+        "startingBid": 2,
+        "country": "Argentina"
+      },
+      {
+        "name": "George Weah",
+        "type": "Prime",
+        "position": "CF",
+        "alternatePosition": "SS",
+        "rating": 101,
+        "playstyle": "Goal Poacher",
+        "startingBid": 2,
+        "country": "Liberia"
+      },
+      {
+        "name": "Raúl",
+        "type": "Prime",
+        "position": "CF",
+        "alternatePosition": "SS",
+        "rating": 101,
+        "playstyle": "Goal Poacher",
+        "startingBid": 2,
+        "country": "Spain"
+      },
+      {
+        "name": "Filippo Inzaghi",
+        "type": "Prime",
+        "position": "CF",
+        "alternatePosition": "SS",
+        "rating": 100,
+        "playstyle": "Fox In The Box",
+        "startingBid": 1,
+        "country": "Italy"
+      }
+    ],
+    "wingers": [
+      {
+        "name": "Lionel Messi",
+        "type": "Prime",
+        "position": "RW",
+        "rating": 104,
+        "playstyle": "Roaming Flank",
+        "startingBid": 2,
+        "country": "Argentina",
+        "alternatePosition": "LW"
+      },
+      {
+        "name": "Cristiano Ronaldo",
+        "type": "Prime",
+        "position": "LW",
+        "rating": 104,
+        "playstyle": "Prolific Winger",
+        "startingBid": 2,
+        "country": "Portugal",
+        "alternatePosition": "RW"
+      },
+      {
+        "name": "Garrincha",
+        "type": "Prime",
+        "position": "RW",
+        "rating": 103,
+        "playstyle": "Prolific Winger",
+        "startingBid": 2,
+        "country": "Brazil",
+        "alternatePosition": "LW"
+      },
+      {
+        "name": "George Best",
+        "type": "Prime",
+        "position": "RW",
+        "rating": 102,
+        "playstyle": "Prolific Winger",
+        "startingBid": 2,
+        "country": "Northern Ireland",
+        "alternatePosition": "LW"
+      },
+      {
+        "name": "Neymar",
+        "type": "Prime",
+        "position": "LW",
+        "rating": 102,
+        "playstyle": "Creative Playmaker",
+        "startingBid": 2,
+        "country": "Brazil",
+        "alternatePosition": "RW"
+      },
+      {
+        "name": "Mohamed Salah",
+        "type": "Prime",
+        "position": "RW",
+        "rating": 102,
+        "playstyle": "Prolific Winger",
+        "startingBid": 2,
+        "country": "Egypt",
+        "alternatePosition": "LW"
+      },
+      {
+        "name": "Gareth Bale",
+        "type": "Prime",
+        "position": "RW",
+        "rating": 101,
+        "playstyle": "Prolific Winger",
+        "startingBid": 2,
+        "country": "Wales",
+        "alternatePosition": "LW"
+      },
+      {
+        "name": "Luís Figo",
+        "type": "Prime",
+        "position": "RW",
+        "rating": 101,
+        "playstyle": "Cross Specialist",
+        "startingBid": 2,
+        "country": "Portugal",
+        "alternatePosition": "LW"
+      },
+      {
+        "name": "Franck Ribéry",
+        "type": "Prime",
+        "position": "LW",
+        "rating": 100,
+        "playstyle": "Prolific Winger",
+        "startingBid": 1,
+        "country": "France",
+        "alternatePosition": "RW"
+      },
+      {
+        "name": "Arjen Robben",
+        "type": "Prime",
+        "position": "RW",
+        "rating": 102,
+        "playstyle": "Roaming Flank",
+        "startingBid": 2,
+        "country": "Netherlands",
+        "alternatePosition": "LW"
+      },
+      {
+        "name": "Eden Hazard",
+        "type": "Prime",
+        "position": "LW",
+        "rating": 100,
+        "playstyle": "Prolific Winger",
+        "startingBid": 1,
+        "country": "Belgium",
+        "alternatePosition": "RW"
+      },
+      {
+        "name": "Hristo Stoichkov",
+        "type": "Prime",
+        "position": "LW",
+        "rating": 101,
+        "playstyle": "Prolific Winger",
+        "startingBid": 2,
+        "country": "Bulgaria",
+        "alternatePosition": "RW"
+      },
+      {
+        "name": "Khvicha Kvaratskhelia",
+        "type": "Prime",
+        "position": "LW",
+        "rating": 99,
+        "playstyle": "Prolific Winger",
+        "startingBid": 1,
+        "country": "Georgia",
+        "alternatePosition": "RW"
+      },
+      {
+        "name": "Vinícius Júnior",
+        "type": "Prime",
+        "position": "LW",
+        "rating": 101,
+        "playstyle": "Prolific Winger",
+        "startingBid": 2,
+        "country": "Brazil",
+        "alternatePosition": "RW"
+      },
+      {
+        "name": "Lamine Yamal",
+        "type": "Prime",
+        "position": "RW",
+        "rating": 99,
+        "playstyle": "Creative Playmaker",
+        "startingBid": 1,
+        "country": "Spain",
+        "alternatePosition": "LW"
+      },
+      {
+        "name": "Bukayo Saka",
+        "type": "Prime",
+        "position": "RW",
+        "rating": 99,
+        "playstyle": "Prolific Winger",
+        "startingBid": 1,
+        "country": "England",
+        "alternatePosition": "LW"
+      },
+      {
+        "name": "Luis Díaz",
+        "type": "Prime",
+        "position": "LW",
+        "rating": 98,
+        "playstyle": "Prolific Winger",
+        "startingBid": 1,
+        "country": "Colombia",
+        "alternatePosition": "RW"
+      },
+      {
+        "name": "Ángel Di María",
+        "type": "Prime",
+        "position": "RW",
+        "rating": 100,
+        "playstyle": "Cross Specialist",
+        "startingBid": 1,
+        "country": "Argentina",
+        "alternatePosition": "LW"
+      },
+      {
+        "name": "Son Heung-min",
+        "type": "Prime",
+        "position": "LW",
+        "rating": 101,
+        "playstyle": "Prolific Winger",
+        "startingBid": 2,
+        "country": "South Korea",
+        "alternatePosition": "RW"
+      },
+      {
+        "name": "Sadio Mané",
+        "type": "Prime",
+        "position": "LW",
+        "rating": 100,
+        "playstyle": "Prolific Winger",
+        "startingBid": 1,
+        "country": "Senegal",
+        "alternatePosition": "RW"
+      },
+      {
+        "name": "David Villa",
+        "type": "Prime",
+        "position": "LW",
+        "alternatePosition": "CF",
+        "rating": 101,
+        "playstyle": "Prolific Winger",
+        "startingBid": 2,
+        "country": "Spain"
+      },
+      {
+        "name": "Wayne Rooney",
+        "type": "Prime",
+        "position": "LW",
+        "alternatePosition": "CF",
+        "rating": 102,
+        "playstyle": "Roaming Flank",
+        "startingBid": 2,
+        "country": "England"
+      },
+      {
+        "name": "Mario Kempes",
+        "type": "Prime",
+        "position": "LW",
+        "alternatePosition": "CF",
+        "rating": 101,
+        "playstyle": "Prolific Winger",
+        "startingBid": 2,
+        "country": "Argentina"
+      },
+      {
+        "name": "Antonio Cassano",
+        "type": "Prime",
+        "position": "LW",
+        "alternatePosition": "SS",
+        "rating": 98,
+        "playstyle": "Creative Playmaker",
+        "startingBid": 1,
+        "country": "Italy"
+      },
+      {
+        "name": "Ryan Babel",
+        "type": "Prime",
+        "position": "LW",
+        "alternatePosition": "CF",
+        "rating": 96,
+        "playstyle": "Prolific Winger",
+        "startingBid": 1,
+        "country": "Netherlands"
+      },
+      {
+        "name": "Jairzinho",
+        "type": "Prime",
+        "position": "RW",
+        "alternatePosition": "CF",
+        "rating": 102,
+        "playstyle": "Prolific Winger",
+        "startingBid": 2,
+        "country": "Brazil"
+      },
+      {
+        "name": "Stanley Matthews",
+        "type": "Prime",
+        "position": "RW",
+        "alternatePosition": "RM",
+        "rating": 99,
+        "playstyle": "Cross Specialist",
+        "startingBid": 1,
+        "country": "England"
+      },
+      {
+        "name": "Claudio Caniggia",
+        "type": "Prime",
+        "position": "RW",
+        "alternatePosition": "CF",
+        "rating": 99,
+        "playstyle": "Prolific Winger",
+        "startingBid": 1,
+        "country": "Argentina"
+      },
+      {
+        "name": "Bebeto",
+        "type": "Prime",
+        "position": "RW",
+        "alternatePosition": "CF",
+        "rating": 100,
+        "playstyle": "Roaming Flank",
+        "startingBid": 1,
+        "country": "Brazil"
+      },
+      {
+        "name": "Eusébio",
+        "type": "Prime",
+        "position": "RW",
+        "alternatePosition": "CF",
+        "rating": 103,
+        "playstyle": "Prolific Winger",
+        "startingBid": 2,
+        "country": "Portugal"
+      }
+    ],
+    "wideMidfielders": [
+      {
+        "name": "Ryan Giggs",
+        "type": "Prime",
+        "position": "LM",
+        "rating": 100,
+        "playstyle": "Prolific Winger",
+        "startingBid": 1,
+        "country": "Wales",
+        "alternatePosition": "LW"
+      },
+      {
+        "name": "Pavel Nedvěd",
+        "type": "Prime",
+        "position": "LM",
+        "rating": 101,
+        "playstyle": "Box-to-Box",
+        "startingBid": 2,
+        "country": "Czechia",
+        "alternatePosition": "LW"
+      },
+      {
+        "name": "Robert Pires",
+        "type": "Prime",
+        "position": "LM",
+        "rating": 99,
+        "playstyle": "Cross Specialist",
+        "startingBid": 1,
+        "country": "France",
+        "alternatePosition": "LW"
+      },
+      {
+        "name": "Ivan Perišić",
+        "type": "Prime",
+        "position": "LM",
+        "rating": 99,
+        "playstyle": "Cross Specialist",
+        "startingBid": 1,
+        "country": "Croatia",
+        "alternatePosition": "LW"
+      },
+      {
+        "name": "Park Ji-sung",
+        "type": "Prime",
+        "position": "RM",
+        "rating": 97,
+        "playstyle": "Box-to-Box",
+        "startingBid": 1,
+        "country": "South Korea",
+        "alternatePosition": "RW"
+      },
+      {
+        "name": "Steve McManaman",
+        "type": "Prime",
+        "position": "RM",
+        "rating": 97,
+        "playstyle": "Cross Specialist",
+        "startingBid": 1,
+        "country": "England",
+        "alternatePosition": "RW"
+      },
+      {
+        "name": "Harry Kewell",
+        "type": "Prime",
+        "position": "LM",
+        "rating": 98,
+        "playstyle": "Prolific Winger",
+        "startingBid": 1,
+        "country": "Australia",
+        "alternatePosition": "LW"
+      },
+      {
+        "name": "Marc Overmars",
+        "type": "Prime",
+        "position": "LM",
+        "rating": 100,
+        "playstyle": "Prolific Winger",
+        "startingBid": 1,
+        "country": "Netherlands",
+        "alternatePosition": "LW"
+      },
+      {
+        "name": "Joaquín",
+        "type": "Prime",
+        "position": "RM",
+        "rating": 97,
+        "playstyle": "Cross Specialist",
+        "startingBid": 1,
+        "country": "Spain",
+        "alternatePosition": "RW"
+      },
+      {
+        "name": "Jesús Navas",
+        "type": "Prime",
+        "position": "RM",
+        "rating": 98,
+        "playstyle": "Cross Specialist",
+        "startingBid": 1,
+        "country": "Spain",
+        "alternatePosition": "RW"
+      },
+      {
+        "name": "Dirk Kuyt",
+        "type": "Prime",
+        "position": "RM",
+        "rating": 98,
+        "playstyle": "Box-to-Box",
+        "startingBid": 1,
+        "country": "Netherlands",
+        "alternatePosition": "RW"
+      },
+      {
+        "name": "Claudio Marchisio",
+        "type": "Prime",
+        "position": "RM",
+        "rating": 98,
+        "playstyle": "Box-to-Box",
+        "startingBid": 1,
+        "country": "Italy",
+        "alternatePosition": "RW"
+      },
+      {
+        "name": "Juan Mata",
+        "type": "Prime",
+        "position": "RM",
+        "rating": 97,
+        "playstyle": "Creative Playmaker",
+        "startingBid": 1,
+        "country": "Spain",
+        "alternatePosition": "RW"
+      },
+      {
+        "name": "Nani",
+        "type": "Prime",
+        "position": "RM",
+        "rating": 98,
+        "playstyle": "Prolific Winger",
+        "startingBid": 1,
+        "country": "Portugal",
+        "alternatePosition": "RW"
+      },
+      {
+        "name": "Aiden McGeady",
+        "type": "Prime",
+        "position": "LM",
+        "rating": 95,
+        "playstyle": "Prolific Winger",
+        "startingBid": 1,
+        "country": "Ireland",
+        "alternatePosition": "LW"
+      },
+      {
+        "name": "John Barnes",
+        "type": "Prime",
+        "position": "LM",
+        "alternatePosition": "LW",
+        "rating": 99,
+        "playstyle": "Prolific Winger",
+        "startingBid": 1,
+        "country": "England"
+      },
+      {
+        "name": "Florent Malouda",
+        "type": "Prime",
+        "position": "LM",
+        "alternatePosition": "LW",
+        "rating": 97,
+        "playstyle": "Cross Specialist",
+        "startingBid": 1,
+        "country": "France"
+      },
+      {
+        "name": "Damien Duff",
+        "type": "Prime",
+        "position": "LM",
+        "alternatePosition": "LW",
+        "rating": 97,
+        "playstyle": "Prolific Winger",
+        "startingBid": 1,
+        "country": "Ireland"
+      },
+      {
+        "name": "Finidi George",
+        "type": "Prime",
+        "position": "RM",
+        "alternatePosition": "RW",
+        "rating": 97,
+        "playstyle": "Prolific Winger",
+        "startingBid": 1,
+        "country": "Nigeria"
+      },
+      {
+        "name": "David Ginola",
+        "type": "Prime",
+        "position": "RM",
+        "alternatePosition": "LW",
+        "rating": 98,
+        "playstyle": "Cross Specialist",
+        "startingBid": 1,
+        "country": "France"
+      }
+    ]
+  }
+}
