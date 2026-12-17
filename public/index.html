@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Build your squad in a live football auction with friends.">
+  <title>FOOTBAUCTION — Auction Rooms</title>
+  <link rel="stylesheet" href="/css/style.css">
+  <script src="/socket.io/socket.io.js" defer></script>
+  <script src="/js/client.js" defer></script>
+</head>
+<body>
+<header class="top"><a class="brand" href="/">F<span>·</span>A</a><div class="top-actions"><button id="themeToggle" class="mini" type="button" aria-label="Switch color theme">Light mode</button><span><i id="liveDot"></i><span id="connection">Connecting…</span></span></div></header>
+<div id="noticeToast" class="notice-toast" role="status" aria-live="polite" hidden></div>
+<main>
+<section id="entry" class="entry">
+  <div class="hero"><p class="eyebrow">THREE PLAYER MODES · UP TO 8 MANAGERS</p><h1>Build a squad<br><em>under pressure.</em></h1><p>One shared room. Ten seconds on the clock. Eleven players to your name.</p><div class="hero-tags"><span>Host-set budget</span><span>Three player pools</span><span>Live bidding</span></div></div>
+  <div class="entry-grid">
+    <form id="createForm" class="panel"><p class="eyebrow">HOST A ROOM</p><h2>Start the auction</h2><label>Your manager name</label><input name="name" maxlength="20" required placeholder="e.g. The Gaffer"><label>Starting credits per manager</label><input name="wallet" type="number" min="1" step="1" value="100" required><small class="field-hint">Every manager in this room starts with this wallet.</small><label>Player mode</label><select name="mode" required><option value="prime">Prime</option><option value="btstEpic">Big Time / Show Time / Epic</option><option value="standard">Standard</option></select><button class="primary">Create room <b>↗</b></button></form>
+    <form id="joinForm" class="panel"><p class="eyebrow">JOIN YOUR FRIENDS</p><h2>Enter a room</h2><label>Your manager name</label><input name="name" maxlength="20" required placeholder="e.g. Touchline Poet"><label>Room code</label><input name="code" maxlength="6" required placeholder="ABC123"><button class="secondary">Join room <b>↗</b></button><p id="entryNotice" class="notice"></p></form>
+  </div>
+</section>
+<section id="room" hidden>
+  <div class="room-head"><div><p class="eyebrow" id="stageLabel">ROOM LOBBY</p><h1 id="stageTitle">Managers are arriving.</h1><p id="stageDesc">Share the room code and get your league together.</p></div><div class="room-tools"><div class="room-code"><small>ROOM CODE</small><strong id="roomCode">——</strong></div><div class="room-actions"><button id="copyRoomCode" class="secondary" type="button">Copy room code</button><button id="leaveRoomButton" class="quiet host-room-action" type="button" hidden>Close room & leave</button></div></div></div>
+  <div id="lobbyView" class="columns">
+    <section class="panel"><div class="panel-title"><div><p class="eyebrow">THE ROOM</p><h2>Managers</h2></div><span id="managerCount" class="count">0 / 8</span></div><ul id="managerList" class="manager-list"></ul><div class="jersey-picker"><p class="eyebrow">YOUR JERSEY</p><p class="fine">Choose a color that no other manager has. It will identify your bids and team.</p><div id="jerseyChoices" class="jersey-choices"></div></div><p id="walletRules" class="fine">Every manager starts with 100 credits. The host can begin with 2–8 managers.</p><button id="formationStart" class="primary" hidden>Choose formations <b>→</b></button></section>
+    <section id="formationPanel" class="panel" hidden><p class="eyebrow">YOUR SHAPE</p><h2>Choose a formation</h2><p class="fine">Your formation locks when the auction starts. Only open compatible slots can bid.</p><div id="formationGrid" class="formation-grid"></div><p id="formationState" class="fine"></p><button id="auctionStart" class="primary" hidden>Start live auction <b>→</b></button></section>
+  </div>
+  <div id="auctionView" hidden>
+    <div class="auction-top"><div><p class="eyebrow">LIVE AUCTION</p><strong id="auctionRoomTag"></strong></div><div class="timer"><small>TIME LEFT</small><strong id="timer">10</strong></div><div class="progress"><span id="playerProgress"></span></div></div>
+    <div class="auction-layout">
+      <section class="auction-main">
+        <div class="player-card"><div class="card-top"><span id="cardMode">PRIME · UP FOR AUCTION</span><strong id="rating">—</strong></div><div class="player-line"><div><h2 id="playerName">Waiting…</h2><p id="playstyle"></p></div><div class="position" id="position">—</div></div><div class="card-foot"><span id="phase">POSITION PHASE</span><span id="playerStartBid">STARTS AT — CR</span></div></div>
+        <div class="bid-box"><div class="bid-now"><small>HIGHEST LIVE BID</small><strong><span id="bidAmount" aria-live="polite" aria-atomic="true">0</span><small>CR</small></strong><span id="bidder" aria-live="polite" aria-atomic="true">Leading manager: none yet</span></div><div class="bid-actions"><button class="bid" data-increment="1">+1</button><button class="bid" data-increment="5">+5</button><button class="bid" data-increment="10">+10</button><button id="allInButton" class="all-in">ALL IN · 50 CR</button><button id="passButton" class="quiet">Pass · <span id="skipCount">skip this player</span></button></div><p id="bidNotice" class="notice"></p></div>
+      </section>
+      <aside class="panel"><div class="panel-title"><div><p class="eyebrow">LIVE ROOM</p><h2>Squads & credits</h2></div></div><ul id="auctionManagers" class="manager-list"></ul><section class="highest-sales"><p class="eyebrow">TOP SALES · LIVE</p><h3>Most expensive players</h3><ol id="highestSales" class="highest-sales-list"></ol></section><div class="squad-title"><p class="eyebrow">YOUR TEAM SHEET</p><span id="squadCount">0 / 11</span></div><div id="liveTeamSheet" class="live-team-sheet"></div><div id="slotCount" class="slots"></div></aside>
+    </div>
+  </div>
+  <div id="tacticsView" class="tactics-view" hidden><div class="columns"><section class="panel"><p class="eyebrow">YOUR TOUCHLINE</p><h2>Choose your playstyle</h2><div id="tacticGrid" class="tactic-grid"></div><button id="readyButton" class="primary">Mark my team ready <b>→</b></button><p id="readyStatus" class="fine"></p><button id="simulationStart" class="primary" hidden>Start simulation <b>→</b></button><p id="simulationStatus" class="fine">Review every lineup before kickoff.</p><p id="tacticsTimer" class="review-timer">Simulation begins in 60s</p></section><section class="panel"><p class="eyebrow">TEAM PROGRESS</p><h2>Managers</h2><ul id="tacticManagers" class="manager-list"></ul></section></div><section class="panel team-review-panel"><p class="eyebrow">BEFORE KICKOFF</p><h2>Review every team</h2><p class="fine">Check each formation, player position, and selected playstyle. Managers can adjust their lineup for 60 seconds. The host can start early once everyone is ready.</p><div id="teamReviewGrid" class="team-review-grid"></div></section></div>
+  <div id="simulationView" hidden>
+    <section class="panel live-match-panel" aria-label="Live match animation"><div class="live-match-heading"><div><p class="eyebrow" id="liveMatchStage">LIVE MATCH</p><h2 id="liveMatchFixture">Teams warming up…</h2></div><strong class="live-match-clock"><span class="live-dot"></span><span id="liveMatchMinute">00′</span></strong></div><div class="live-match-score"><span id="liveHomeName">Home</span><strong><span id="liveHomeGoals">0</span><i>:</i><span id="liveAwayGoals">0</span></strong><span id="liveAwayName">Away</span></div><div id="livePitch" class="live-pitch" aria-label="Animated football pitch"><div class="pitch-lines"></div><span class="live-player home-player p1"></span><span class="live-player home-player p2"></span><span class="live-player home-player p3"></span><span class="live-player home-player p4"></span><span class="live-player home-player p5"></span><span class="live-player away-player p1"></span><span class="live-player away-player p2"></span><span class="live-player away-player p3"></span><span class="live-player away-player p4"></span><span class="live-player away-player p5"></span><span id="liveBall" class="live-ball"></span></div><p id="liveCommentary" class="live-commentary" aria-live="polite">Kick-off is moments away.</p></section>
+    <div class="columns">
+      <section class="panel">
+        <p class="eyebrow" id="simulationStage">LIVE LEAGUE</p>
+        <h2 id="simulationFixture">Next match loading…</h2>
+        <p class="fine" id="simulationProgress"></p>
+        <div class="scorecard">
+          <strong id="simulationHome">Home</strong>
+          <strong><span id="simulationHomeScore">0</span> – <span id="simulationAwayScore">0</span></strong>
+          <strong id="simulationAway">Away</strong>
+        </div>
+        <ul id="simulationEvents" class="manager-list"></ul>
+      </section>
+      <section class="panel">
+        <p class="eyebrow">LIVE STANDINGS</p>
+        <h2>League table</h2>
+        <p id="simulationTableProgress" class="fine"></p>
+        <div id="liveStandings"></div>
+        <div id="simulationSpeedControls" hidden>
+          <p class="eyebrow">MATCH SPEED</p>
+          <button type="button" data-sim-speed="1">1× · 20 sec</button>
+          <button type="button" data-sim-speed="2">2× · 10 sec</button>
+          <button type="button" data-sim-speed="4">4× · 5 sec</button>
+          <button type="button" data-sim-speed="8">8× · 2.5 sec</button>
+        </div>
+      </section>
+    </div>
+    <section class="panel match-panel"><p class="eyebrow">RECENT RESULTS</p><h2>Latest fixtures</h2><div id="simulationRecent"></div></section>
+  </div>  <div id="resultsView" hidden><section class="result-hero"><p class="eyebrow">FULL TIME · SIMULATED TOURNAMENT</p><h1 id="champion">Champions</h1><p id="runnerUp"></p><small>All matches and events below are simulated by the website.</small></section><div class="columns"><section class="panel"><p class="eyebrow">LEAGUE TABLE</p><h2>Final standings</h2><div id="standings"></div></section><section class="panel"><p class="eyebrow">TOURNAMENT TOTALS</p><h2>Match events</h2><div id="totals" class="totals"></div></section></div><section class="panel leaderboard-panel"><p class="eyebrow">PLAYER LEADERS</p><h2>Top scorers & assists</h2><div class="leaderboards"><article class="leaders-card"><h3>Top scorers</h3><div id="topScorers" class="leader-list"></div></article><article class="leaders-card"><h3>Top assists</h3><div id="topAssists" class="leader-list"></div></article></div></section><section class="panel match-panel"><p class="eyebrow">MATCH CENTRE</p><h2>Fixtures & events</h2><div id="matches"></div></section></div>
+</section>
+</main>
+<footer>Build your squad your way · Independent fan project.</footer>
+</body>
+</html>
